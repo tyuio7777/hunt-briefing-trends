@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T00:43:37Z",
+  "generated_at": "2026-11-30T01:13:36Z",
   "status": "ok",
   "scope": "briefing_sources",
   "from_date": "2026-11-24",
@@ -71,7 +71,7 @@
             {
               "id": "2026-11-30",
               "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
               "published_at": "2026-11-30T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
@@ -139,7 +139,7 @@
             {
               "id": "2026-11-30",
               "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
               "published_at": "2026-11-30T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
@@ -194,7 +194,7 @@
             {
               "id": "2026-11-30",
               "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
               "published_at": "2026-11-30T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
@@ -226,7 +226,7 @@
             {
               "id": "2026-11-30",
               "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
               "published_at": "2026-11-30T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
@@ -249,7 +249,7 @@
             {
               "id": "2026-11-30",
               "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
               "published_at": "2026-11-30T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
@@ -272,7 +272,7 @@
             {
               "id": "2026-11-30",
               "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
               "published_at": "2026-11-30T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
@@ -286,6 +286,6 @@
     }
   ],
   "latest_briefing_at": "2026-11-30T09:00:00+09:00",
-  "source_sha": "6f6183c8671b104ecaf1b575e8a1173aa07ab40a",
-  "source_checked_at": "2026-11-30T00:43:37Z"
+  "source_sha": "8fc1bd8ace3efcb0aef32b6fe897c17251a0b903",
+  "source_checked_at": "2026-11-30T01:13:36Z"
 }

@@ -2,7 +2,7 @@
   "issue": {
     "id": "2026-11-30",
     "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-    "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+    "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
     "published_at": "2026-11-30T09:00:00+09:00",
     "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
     "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
@@ -11,10 +11,10 @@
   "document": {
     "date": "2026-11-30",
     "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-    "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+    "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
     "subject": "[주간 브리핑] Hunt: Showdown 커뮤니티·유출 동향 - 2026.11.30",
     "published_at": "2026-11-30T09:00:00+09:00",
-    "summary": "Reap the Harvest Stage 4가 약 65%에 도달한 가운데 Cleaver 해금 여부, 12월 1일 03:00 KST Labor of Love 추천 마감, 11월 29일 SteamDB 변경 신호를 추적합니다.",
+    "summary": "Reap the Harvest 누적 322,978,936점(전체 목표 약 65%, Cleaver 해금 기준 약 92.3%)을 바탕으로 Cleaver 해금 여부, 12월 1일 03:00 KST Labor of Love 추천 마감, 11월 29일 SteamDB 변경 신호를 추적합니다.",
     "hero": {
       "alt": "Hunt Showdown 1896 Blood Testament Chapter 3",
       "url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
@@ -128,9 +128,10 @@
       {
         "id": "community-reap-stage-4-progress",
         "category": "community",
-        "title": "Reap Stage 4 약 65% 진행",
+        "title": "Reap 누적 전체 목표 약 65% · Cleaver 해금 기준 약 92.3%",
         "source_urls": [
-          "https://bayouledger.com/?period=blood-testament"
+          "https://bayouledger.com/?period=blood-testament",
+          "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament"
         ]
       },
       {
