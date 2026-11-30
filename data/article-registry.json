@@ -3800,6 +3800,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [
@@ -3889,6 +3898,14 @@
         {
           "topic": "events",
           "briefing_id": "2026-11-28",
+          "title": "Reap the Harvest 5단계 보상 구조",
+          "terms": [
+            "보상"
+          ]
+        },
+        {
+          "topic": "events",
+          "briefing_id": "2026-11-30",
           "title": "Reap the Harvest 5단계 보상 구조",
           "terms": [
             "보상"
@@ -4812,6 +4829,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [],
@@ -4988,6 +5014,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [],
@@ -5063,6 +5098,15 @@
           "published_at": "2026-11-28T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
@@ -5236,12 +5280,29 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [
         {
           "topic": "fairness",
           "briefing_id": "2026-11-28",
+          "title": "Fair Play Task Force 후속 운영",
+          "terms": [
+            "fair play"
+          ]
+        },
+        {
+          "topic": "fairness",
+          "briefing_id": "2026-11-30",
           "title": "Fair Play Task Force 후속 운영",
           "terms": [
             "fair play"
@@ -5267,6 +5328,15 @@
           "published_at": "2026-11-28T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
@@ -5314,6 +5384,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [],
@@ -5336,6 +5415,61 @@
           "published_at": "2026-11-28T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "48e8c4fa1d38abcc362ebb34",
+      "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58094&page=1",
+      "title": "한국 커뮤니티 Lancaster 평가",
+      "first_included_at": "2026-11-30T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "3afe1e8822204b8a98bb08ba",
+      "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58155&t=cv",
+      "title": "한국 커뮤니티의 다음 시즌 예고 대기",
+      "first_included_at": "2026-11-30T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-11-30",
+          "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Stage 4 65% · Labor of Love D-1 · SteamDB 변경 추적",
+          "published_at": "2026-11-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
@@ -5734,6 +5868,30 @@
     {
       "briefing_id": "2026-11-28",
       "title": "11월 27일 SteamDB 변경의 패치 연관설",
+      "url": "https://steamdb.info/app/594650/history/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-11-30",
+      "title": "Labor of Love 후보 추천 마감 임박",
+      "url": "https://steamcommunity.com/app/594650/allnews?l=english",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-11-30",
+      "title": "Reap Stage 4 약 65% 진행",
+      "url": "https://bayouledger.com/?period=blood-testament",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-11-30",
+      "title": "Reap Stage 4 · Cleaver 해금 시점 추정",
+      "url": "https://bayouledger.com/?period=blood-testament",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-11-30",
+      "title": "11월 29일 SteamDB 변경의 패치 연관설",
       "url": "https://steamdb.info/app/594650/history/",
       "reason": "unidentified_article"
     }
