@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T16:43:39Z",
-  "source_checked_at": "2026-12-01T16:43:39Z",
+  "generated_at": "2026-12-01T17:13:40Z",
+  "source_checked_at": "2026-12-01T17:13:40Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1850460853004226",
+      "title": "Carrion's Call starts December 8th",
+      "published_at": "2026-12-01T16:56:30Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004226"
+    },
     {
       "id": "1849827110443476",
       "title": "A Fresh Contract: Nominate Hunt for Labor of Love",
@@ -119,12 +125,6 @@
       "title": "Player Survey 2026 | Hunt: Showdown 1896",
       "published_at": "2026-09-30T16:42:31Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656378344"
-    },
-    {
-      "id": "1844751498234788",
-      "title": "Chapter 2 Trailer | Blood Testament | Hunt: Showdown 1896",
-      "published_at": "2026-09-29T16:10:36Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498234788"
     }
   ]
 }
