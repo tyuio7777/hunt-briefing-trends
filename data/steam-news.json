@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "generated_at": "2026-12-01T22:43:38Z",
   "source_checked_at": "2026-12-01T22:43:38Z",
-  "status": "ok",
+  "status": "error",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
@@ -126,5 +126,6 @@
       "published_at": "2026-09-30T16:42:31Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656378344"
     }
-  ]
+  ],
+  "last_attempt_at": "2026-12-01T23:13:37Z"
 }
