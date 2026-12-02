@@ -3809,6 +3809,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [
@@ -3906,6 +3915,14 @@
         {
           "topic": "events",
           "briefing_id": "2026-11-30",
+          "title": "Reap the Harvest 5단계 보상 구조",
+          "terms": [
+            "보상"
+          ]
+        },
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-02",
           "title": "Reap the Harvest 5단계 보상 구조",
           "terms": [
             "보상"
@@ -5023,6 +5040,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [],
@@ -5107,6 +5133,15 @@
           "published_at": "2026-11-30T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
@@ -5289,6 +5324,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [
@@ -5303,6 +5347,14 @@
         {
           "topic": "fairness",
           "briefing_id": "2026-11-30",
+          "title": "Fair Play Task Force 후속 운영",
+          "terms": [
+            "fair play"
+          ]
+        },
+        {
+          "topic": "fairness",
+          "briefing_id": "2026-12-02",
           "title": "Fair Play Task Force 후속 운영",
           "terms": [
             "fair play"
@@ -5338,6 +5390,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [],
@@ -5360,6 +5421,15 @@
           "published_at": "2026-11-28T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-28.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
@@ -5393,6 +5463,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
       "evidence": [],
@@ -5424,6 +5503,15 @@
           "published_at": "2026-11-30T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        },
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
@@ -5474,6 +5562,41 @@
         }
       ],
       "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "d34d8d84070f16ffcae6a3fe",
+      "url": "https://reddit.com/comments/1ya7qtd",
+      "title": "글로벌 Carrion's Call 반응",
+      "first_included_at": "2026-12-02T09:00:00+09:00",
+      "topics": [
+        "lore"
+      ],
+      "origins": [
+        "community",
+        "unconfirmed"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-02",
+          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+          "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
+          "published_at": "2026-12-02T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.html",
+          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
+        }
+      ],
+      "evidence": [
+        {
+          "topic": "lore",
+          "briefing_id": "2026-12-02",
+          "title": "Carrion's Call 겨울·눈 테마 추측",
+          "terms": [
+            "추측"
+          ]
+        }
+      ],
       "rule_version": "1"
     }
   ],
@@ -5893,6 +6016,36 @@
       "briefing_id": "2026-11-30",
       "title": "11월 29일 SteamDB 변경의 패치 연관설",
       "url": "https://steamdb.info/app/594650/history/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-02",
+      "title": "Carrion's Call 12월 8일 시작",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-02",
+      "title": "Blood Testament 12월 8일 종료",
+      "url": "https://store.crytek.com/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-02",
+      "title": "Reap Stage 5 386,066,980 / 500,000,000점",
+      "url": "https://bayouledger.com/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-02",
+      "title": "글로벌 Reap 실시간 추적",
+      "url": "https://bayouledger.com/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-02",
+      "title": "12월 1일 SteamDB 변경의 Update 2.10 연관설",
+      "url": "https://steamdb.info/app/594650/depots/",
       "reason": "unidentified_article"
     }
   ]
