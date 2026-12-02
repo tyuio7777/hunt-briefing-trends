@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T16:43:38Z",
-  "source_checked_at": "2026-12-02T16:43:38Z",
+  "generated_at": "2026-12-02T17:13:40Z",
+  "source_checked_at": "2026-12-02T17:13:40Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1851095567569342",
+      "title": "Dev Stream Live Now",
+      "published_at": "2026-12-02T17:00:52Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569342"
+    },
     {
       "id": "1850460853004226",
       "title": "Carrion's Call starts December 8th",
@@ -119,12 +125,6 @@
       "title": "Blood Testament Chapter 2 | Developer Live Stream",
       "published_at": "2026-10-01T16:01:33Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656382009"
-    },
-    {
-      "id": "1845383656378344",
-      "title": "Player Survey 2026 | Hunt: Showdown 1896",
-      "published_at": "2026-09-30T16:42:31Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656378344"
     }
   ]
 }
