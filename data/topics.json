@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T00:43:37Z",
+  "generated_at": "2026-12-02T01:13:37Z",
   "status": "ok",
   "scope": "briefing_sources",
   "from_date": "2026-11-26",
@@ -9,7 +9,7 @@
   "total": 8,
   "previous_total": 14,
   "small_sample": true,
-  "excluded_total": 76,
+  "excluded_total": 75,
   "registry_total": 141,
   "topics": [
     {
@@ -79,7 +79,7 @@
             },
             {
               "id": "2026-12-02",
-              "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+              "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
               "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
               "published_at": "2026-12-02T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
@@ -128,19 +128,20 @@
         {
           "id": "d34d8d84070f16ffcae6a3fe",
           "url": "https://reddit.com/comments/1ya7qtd",
-          "title": "글로벌 Carrion's Call 반응",
+          "title": "Carrion's Call 12월 8일 시작",
           "first_included_at": "2026-12-02T09:00:00+09:00",
           "topics": [
             "lore"
           ],
           "origins": [
+            "official",
             "community",
             "unconfirmed"
           ],
           "briefings": [
             {
               "id": "2026-12-02",
-              "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+              "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
               "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
               "published_at": "2026-12-02T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
@@ -200,7 +201,7 @@
             },
             {
               "id": "2026-12-02",
-              "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+              "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
               "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
               "published_at": "2026-12-02T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
@@ -232,7 +233,7 @@
             },
             {
               "id": "2026-12-02",
-              "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+              "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
               "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
               "published_at": "2026-12-02T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
@@ -273,7 +274,7 @@
             },
             {
               "id": "2026-12-02",
-              "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+              "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
               "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
               "published_at": "2026-12-02T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
@@ -314,7 +315,7 @@
             },
             {
               "id": "2026-12-02",
-              "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+              "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
               "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
               "published_at": "2026-12-02T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
@@ -375,6 +376,6 @@
     }
   ],
   "latest_briefing_at": "2026-12-02T09:00:00+09:00",
-  "source_sha": "49e9c16fe0b4d02a13e5e6bdcd5df420962b5e9f",
-  "source_checked_at": "2026-12-02T00:43:37Z"
+  "source_sha": "b579034399aabeef28f5d533135c00fab2d1f314",
+  "source_checked_at": "2026-12-02T01:13:37Z"
 }

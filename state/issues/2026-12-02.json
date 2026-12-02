@@ -1,7 +1,7 @@
 {
   "issue": {
     "id": "2026-12-02",
-    "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+    "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
     "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
     "published_at": "2026-12-02T09:00:00+09:00",
     "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-02.json",
@@ -10,7 +10,7 @@
   },
   "document": {
     "date": "2026-12-02",
-    "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
+    "title": "공식 4건 · 커뮤니티 7건 · 루머 2건",
     "subtitle": "Cleaver 해금 · Stage 5 77% · Carrion's Call 12월 8일",
     "subject": "[주간 브리핑] Hunt: Showdown 커뮤니티·유출 동향 - 2026.12.02",
     "published_at": "2026-12-02T09:00:00+09:00",
@@ -21,7 +21,7 @@
     },
     "stats": {
       "official": 4,
-      "community": 8,
+      "community": 7,
       "leak": 0,
       "rumor": 2
     },
@@ -114,7 +114,7 @@
         "summary": "Hunt: Showdown 1896의 다음 이벤트 Carrion's Call이 시작되는 공식 일정입니다. 종료일은 아직 공개되지 않았습니다.",
         "start_date": "2026-12-08",
         "end_date": "2026-12-08",
-        "source_url": "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements",
+        "source_url": "https://www.reddit.com/r/HuntShowdown/comments/1ya7qtd/carrions_call_starts_december_8th/",
         "status": "confirmed"
       }
     ],
@@ -124,6 +124,7 @@
         "category": "official",
         "title": "Carrion's Call 12월 8일 시작",
         "source_urls": [
+          "https://www.reddit.com/r/HuntShowdown/comments/1ya7qtd/carrions_call_starts_december_8th/",
           "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements"
         ]
       },
@@ -206,14 +207,6 @@
         "title": "Toxic Pancake 최신 콘텐츠 체감",
         "source_urls": [
           "https://www.youtube.com/watch?v=29lAHBschyw"
-        ]
-      },
-      {
-        "id": "community-reap-global-tracker",
-        "category": "community",
-        "title": "글로벌 Reap 실시간 추적",
-        "source_urls": [
-          "https://bayouledger.com/"
         ]
       },
       {
