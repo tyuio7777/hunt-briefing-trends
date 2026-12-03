@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T14:43:38Z",
+  "generated_at": "2026-12-03T15:13:37Z",
   "status": "ok",
   "scope": "briefing_sources",
-  "from_date": "2026-11-27",
-  "through_date": "2026-12-03",
-  "previous_from_date": "2026-11-20",
+  "from_date": "2026-11-28",
+  "through_date": "2026-12-04",
+  "previous_from_date": "2026-11-21",
   "total": 8,
   "previous_total": 14,
   "small_sample": true,
@@ -377,5 +377,5 @@
   ],
   "latest_briefing_at": "2026-12-02T09:00:00+09:00",
   "source_sha": "5b0ea939680de8725a39d78b2f4d540f83da93af",
-  "source_checked_at": "2026-12-03T14:43:38Z"
+  "source_checked_at": "2026-12-03T15:13:37Z"
 }
