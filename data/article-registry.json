@@ -5733,6 +5733,63 @@
       "rule_version": "1"
     },
     {
+      "id": "72c40bbdcf1c84bc8ccbd38a",
+      "url": "https://store.steampowered.com/news/app/594650/view/685272339021037644",
+      "title": "Update 2.10 전투·루팅·수정 공개",
+      "first_included_at": "2026-12-05T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "official"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-05",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
+          "published_at": "2026-12-05T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "97576a9e3b776da13ab35b09",
+      "url": "https://steamcommunity.com/games/594650/announcements/detail/685271704309599181",
+      "title": "Carrion's Call 세 Chapter 공개",
+      "first_included_at": "2026-12-05T09:00:00+09:00",
+      "topics": [
+        "events"
+      ],
+      "origins": [
+        "official"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-05",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
+          "published_at": "2026-12-05T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-05",
+          "title": "Carrion's Call 세 Chapter 공개",
+          "terms": [
+            "chapter"
+          ]
+        }
+      ],
+      "rule_version": "1"
+    },
+    {
       "id": "9dad02a95e049bafffb17bc8",
       "url": "https://reddit.com/comments/1yb5qqi",
       "title": "글로벌 Carrion's Call 방송 반응",
@@ -6200,18 +6257,6 @@
     },
     {
       "briefing_id": "2026-12-05",
-      "title": "Carrion's Call 세 Chapter 공개",
-      "url": "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements",
-      "reason": "unidentified_article"
-    },
-    {
-      "briefing_id": "2026-12-05",
-      "title": "Carrion's Call 12월 8일 시작",
-      "url": "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements",
-      "reason": "unidentified_article"
-    },
-    {
-      "briefing_id": "2026-12-05",
       "title": "Reap Stage 5 468,218,816 / 500,000,000점",
       "url": "https://bayouledger.com/",
       "reason": "unidentified_article"
@@ -6220,6 +6265,18 @@
       "briefing_id": "2026-12-05",
       "title": "12월 4일 SteamDB 변경의 Update 2.10 연관설",
       "url": "https://steamdb.info/sub/155279/history/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-05",
+      "title": "12월 4일 SteamDB 변경의 Update 2.10 연관설",
+      "url": "https://steamdb.info/app/594650/info/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-05",
+      "title": "12월 4일 SteamDB 변경의 Update 2.10 연관설",
+      "url": "https://steamdb.info/app/770720/config/",
       "reason": "unidentified_article"
     }
   ]

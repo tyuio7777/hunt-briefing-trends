@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T00:43:36Z",
+  "generated_at": "2026-12-05T01:13:36Z",
   "status": "ok",
   "scope": "briefing_sources",
   "from_date": "2026-11-29",
   "through_date": "2026-12-05",
   "previous_from_date": "2026-11-22",
-  "total": 6,
+  "total": 8,
   "previous_total": 13,
   "small_sample": true,
   "excluded_total": 79,
-  "registry_total": 144,
+  "registry_total": 146,
   "topics": [
     {
       "id": "events",
       "name": "이벤트·신규 콘텐츠",
-      "count": 2,
+      "count": 3,
       "previous_count": 0,
-      "share": 0.3333333333333333,
+      "share": 0.375,
       "previous_share": 0.0,
       "articles": [
         {
@@ -97,6 +97,40 @@
             }
           ],
           "rule_version": "1"
+        },
+        {
+          "id": "97576a9e3b776da13ab35b09",
+          "url": "https://steamcommunity.com/games/594650/announcements/detail/685271704309599181",
+          "title": "Carrion's Call 세 Chapter 공개",
+          "first_included_at": "2026-12-05T09:00:00+09:00",
+          "topics": [
+            "events"
+          ],
+          "origins": [
+            "official"
+          ],
+          "briefings": [
+            {
+              "id": "2026-12-05",
+              "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+              "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
+              "published_at": "2026-12-05T09:00:00+09:00",
+              "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
+              "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
+              "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+            }
+          ],
+          "evidence": [
+            {
+              "topic": "events",
+              "briefing_id": "2026-12-05",
+              "title": "Carrion's Call 세 Chapter 공개",
+              "terms": [
+                "chapter"
+              ]
+            }
+          ],
+          "rule_version": "1"
         }
       ]
     },
@@ -132,7 +166,7 @@
       "name": "세계관·추측",
       "count": 1,
       "previous_count": 0,
-      "share": 0.16666666666666666,
+      "share": 0.125,
       "previous_share": 0.0,
       "articles": [
         {
@@ -176,7 +210,7 @@
     {
       "id": "unclassified",
       "name": "미분류",
-      "count": 3,
+      "count": 4,
       "previous_count": 11,
       "share": 0.5,
       "previous_share": 0.8461538461538461,
@@ -228,6 +262,29 @@
           "rule_version": "1"
         },
         {
+          "id": "72c40bbdcf1c84bc8ccbd38a",
+          "url": "https://store.steampowered.com/news/app/594650/view/685272339021037644",
+          "title": "Update 2.10 전투·루팅·수정 공개",
+          "first_included_at": "2026-12-05T09:00:00+09:00",
+          "topics": [],
+          "origins": [
+            "official"
+          ],
+          "briefings": [
+            {
+              "id": "2026-12-05",
+              "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+              "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
+              "published_at": "2026-12-05T09:00:00+09:00",
+              "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
+              "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
+              "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+            }
+          ],
+          "evidence": [],
+          "rule_version": "1"
+        },
+        {
           "id": "9dad02a95e049bafffb17bc8",
           "url": "https://reddit.com/comments/1yb5qqi",
           "title": "글로벌 Carrion's Call 방송 반응",
@@ -254,6 +311,6 @@
     }
   ],
   "latest_briefing_at": "2026-12-05T09:00:00+09:00",
-  "source_sha": "1ba1a32f028f4d3297e4b8247fe7fb25a8a2b49c",
-  "source_checked_at": "2026-12-05T00:43:36Z"
+  "source_sha": "5d617c1c82caf5e4b158d1ea1366067f1bf730ed",
+  "source_checked_at": "2026-12-05T01:13:36Z"
 }
