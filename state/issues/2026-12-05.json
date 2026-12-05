@@ -1,0 +1,289 @@
+{
+  "issue": {
+    "id": "2026-12-05",
+    "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+    "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
+    "published_at": "2026-12-05T09:00:00+09:00",
+    "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
+    "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
+    "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+  },
+  "document": {
+    "date": "2026-12-05",
+    "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+    "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
+    "subject": "[주간 브리핑] Hunt: Showdown 커뮤니티·유출 동향 - 2026.12.05",
+    "published_at": "2026-12-05T09:00:00+09:00",
+    "summary": "Update 2.10의 116개 우선 수정·사망 Hunter 루팅 개편·밸런스 조정, Reap the Harvest Stage 5의 468,218,816 / 500,000,000점 진행, 12월 8일 Carrion's Call 전환을 추적합니다.",
+    "hero": {
+      "alt": "Carrion's Call 공식 이벤트 트레일러",
+      "url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+    },
+    "stats": {
+      "official": 5,
+      "community": 7,
+      "leak": 0,
+      "rumor": 2
+    },
+    "calendar_events": [
+      {
+        "event_id": "hunt-blood-testament",
+        "title": "Blood Testament",
+        "summary": "Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.",
+        "start_date": "2026-09-08",
+        "end_date": "2026-12-08",
+        "source_url": "https://store.crytek.com/",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-blood-testament-chapter-3-start",
+        "title": "Blood Testament Chapter 3 적용",
+        "summary": "Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.",
+        "start_date": "2026-11-03",
+        "end_date": "2026-11-03",
+        "source_url": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-as-the-crow-carves-legacy-chronicle-launch",
+        "title": "As the Crow Carves 시작 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.",
+        "start_date": "2026-11-03",
+        "end_date": "2026-11-03",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-start",
+        "title": "Reap the Harvest 개시 (공식 안내 기준)",
+        "summary": "Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.",
+        "start_date": "2026-11-17",
+        "end_date": "2026-11-17",
+        "source_url": "https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-emergency-backend-maintenance-2026-11-20",
+        "title": "긴급 백엔드 점검",
+        "summary": "데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.",
+        "start_date": "2026-11-20",
+        "end_date": "2026-11-20",
+        "source_url": "https://steamcommunity.com/games/594650/announcements/detail/685271070563894007",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-stage-2-lancaster-unlock",
+        "title": "Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-21",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-stage-3-reward-unlock",
+        "title": "Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.",
+        "start_date": "2026-11-26",
+        "end_date": "2026-11-26",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-steam-awards-labor-of-love-nomination-2026",
+        "title": "Steam Awards · Labor of Love 후보 추천 마감",
+        "summary": "Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.",
+        "start_date": "2026-12-01",
+        "end_date": "2026-12-01",
+        "source_url": "https://steamcommunity.com/app/594650/allnews?l=english",
+        "status": "confirmed",
+        "end_at": "2026-12-01T03:00:00+09:00"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-stage-4-cleaver-unlock",
+        "title": "Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "start_date": "2026-11-29",
+        "end_date": "2026-11-29",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-carrions-call-start",
+        "title": "Carrion's Call 시작",
+        "summary": "Hunt: Showdown 1896의 Carrion's Call 이벤트와 Update 2.10 적용이 시작되는 공식 일정입니다. 종료일은 아직 공개되지 않았습니다.",
+        "start_date": "2026-12-08",
+        "end_date": "2026-12-08",
+        "source_url": "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-update-2-10-release",
+        "title": "Update 2.10 적용",
+        "summary": "루팅 개편, 밸런스 조정, CryID 친구 알파와 다수의 버그 수정이 포함된 Update 2.10 적용일입니다.",
+        "start_date": "2026-12-08",
+        "end_date": "2026-12-08",
+        "source_url": "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-pearl-of-the-bayou-dlc-release",
+        "title": "Pearl of the Bayou DLC 출시",
+        "summary": "Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.",
+        "start_date": "2026-12-09",
+        "end_date": "2026-12-09",
+        "source_url": "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-carrions-call-winters-gift-start",
+        "title": "Winter's Gift 시작",
+        "summary": "Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.",
+        "start_date": "2026-12-15",
+        "end_date": "2026-12-15",
+        "source_url": "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+        "status": "confirmed"
+      }
+    ],
+    "sections": [
+      {
+        "id": "official-update-2-10-preview",
+        "category": "official",
+        "title": "Update 2.10 전투·루팅·수정 공개",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+          "https://beforethehunt.com/en/news/yt-U9kmB2ztl3w-carrion-s-call-changes-what-you-can-loot-from-a-downed-hunte"
+        ]
+      },
+      {
+        "id": "official-carrions-call-three-chapters",
+        "category": "official",
+        "title": "Carrion's Call 세 Chapter 공개",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+          "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements"
+        ]
+      },
+      {
+        "id": "official-carrions-call-start",
+        "category": "official",
+        "title": "Carrion's Call 12월 8일 시작",
+        "source_urls": [
+          "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements"
+        ]
+      },
+      {
+        "id": "official-pearl-of-the-bayou-release",
+        "category": "official",
+        "title": "Pearl of the Bayou 12월 9일 출시",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+          "https://beforethehunt.com/en/news/yt-U9kmB2ztl3w-carrion-s-call-changes-what-you-can-loot-from-a-downed-hunte"
+        ]
+      },
+      {
+        "id": "official-winters-gift-start",
+        "category": "official",
+        "title": "Winter's Gift 12월 15일 시작",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+          "https://beforethehunt.com/en/news/yt-U9kmB2ztl3w-carrion-s-call-changes-what-you-can-loot-from-a-downed-hunte"
+        ]
+      },
+      {
+        "id": "community-reap-stage-5-progress",
+        "category": "community",
+        "title": "Reap Stage 5 468,218,816 / 500,000,000점",
+        "source_urls": [
+          "https://bayouledger.com/"
+        ]
+      },
+      {
+        "id": "community-reap-stage-records",
+        "category": "community",
+        "title": "Reap Stage 1~4 완료 기록",
+        "source_urls": [
+          "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament"
+        ]
+      },
+      {
+        "id": "community-carrions-call-livestream-global",
+        "category": "community",
+        "title": "글로벌 Carrion's Call 방송 반응",
+        "source_urls": [
+          "https://www.reddit.com/r/HuntShowdown/comments/1yb5qqi/carrions_call_livestream_highlights/"
+        ]
+      },
+      {
+        "id": "community-lancaster-korea",
+        "category": "community",
+        "title": "한국 커뮤니티 Lancaster 계열 평가",
+        "source_urls": [
+          "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58111&page=1",
+          "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58107&page=1"
+        ]
+      },
+      {
+        "id": "youtube-psychoghost-PAcPYEmOeiw",
+        "category": "community",
+        "title": "Psychoghost Fort Carmick 솔로 플레이",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=PAcPYEmOeiw"
+        ]
+      },
+      {
+        "id": "youtube-rexnor-na67cXkn1uc",
+        "category": "community",
+        "title": "REXNOR 로비 정리 후 경제 운용",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=na67cXkn1uc"
+        ]
+      },
+      {
+        "id": "youtube-toxic-pancake-29lAHBschyw",
+        "category": "community",
+        "title": "Toxic Pancake 최신 콘텐츠 체감",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=29lAHBschyw"
+        ]
+      },
+      {
+        "id": "rumor-steamdb-change-2026-12-04",
+        "category": "rumor",
+        "title": "12월 4일 SteamDB 변경의 Update 2.10 연관설",
+        "source_urls": [
+          "https://steamdb.info/sub/155279/history/"
+        ]
+      },
+      {
+        "id": "rumor-carrions-call-chapter-dates",
+        "category": "rumor",
+        "title": "Carrion's Call Chapter 2·3 날짜 추정",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+          "https://beforethehunt.com/en/news/yt-U9kmB2ztl3w-carrion-s-call-changes-what-you-can-loot-from-a-downed-hunte"
+        ]
+      }
+    ],
+    "source_urls": [
+      "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+      "https://beforethehunt.com/en/news/yt-U9kmB2ztl3w-carrion-s-call-changes-what-you-can-loot-from-a-downed-hunte",
+      "https://store.steampowered.com/oldnews/?appgroupname=Hunt+Showdown&appids=594650&feed=steam_community_announcements",
+      "https://bayouledger.com/",
+      "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+      "https://www.reddit.com/r/HuntShowdown/comments/1yb5qqi/carrions_call_livestream_highlights/",
+      "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58111&page=1",
+      "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58107&page=1",
+      "https://www.youtube.com/watch?v=PAcPYEmOeiw",
+      "https://www.youtube.com/watch?v=na67cXkn1uc",
+      "https://www.youtube.com/watch?v=29lAHBschyw",
+      "https://steamdb.info/sub/155279/history/",
+      "https://store.crytek.com/",
+      "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+      "https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves",
+      "https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/",
+      "https://steamcommunity.com/games/594650/announcements/detail/685271070563894007",
+      "https://steamcommunity.com/app/594650/allnews?l=english"
+    ]
+  }
+}
