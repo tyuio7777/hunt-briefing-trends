@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T14:43:38Z",
+  "generated_at": "2026-12-06T15:13:37Z",
   "status": "ok",
   "scope": "briefing_sources",
-  "from_date": "2026-11-30",
-  "through_date": "2026-12-06",
-  "previous_from_date": "2026-11-23",
-  "total": 8,
-  "previous_total": 13,
+  "from_date": "2026-12-01",
+  "through_date": "2026-12-07",
+  "previous_from_date": "2026-11-24",
+  "total": 6,
+  "previous_total": 7,
   "small_sample": true,
-  "excluded_total": 65,
+  "excluded_total": 60,
   "registry_total": 146,
   "topics": [
     {
@@ -17,7 +17,7 @@
       "name": "이벤트·신규 콘텐츠",
       "count": 3,
       "previous_count": 0,
-      "share": 0.375,
+      "share": 0.5,
       "previous_share": 0.0,
       "articles": [
         {
@@ -147,9 +147,9 @@
       "id": "performance",
       "name": "서버·성능",
       "count": 0,
-      "previous_count": 1,
+      "previous_count": 0,
       "share": 0.0,
-      "previous_share": 0.07692307692307693,
+      "previous_share": 0.0,
       "articles": []
     },
     {
@@ -158,7 +158,7 @@
       "count": 0,
       "previous_count": 1,
       "share": 0.0,
-      "previous_share": 0.07692307692307693,
+      "previous_share": 0.14285714285714285,
       "articles": []
     },
     {
@@ -166,7 +166,7 @@
       "name": "세계관·추측",
       "count": 1,
       "previous_count": 0,
-      "share": 0.125,
+      "share": 0.16666666666666666,
       "previous_share": 0.0,
       "articles": [
         {
@@ -210,57 +210,11 @@
     {
       "id": "unclassified",
       "name": "미분류",
-      "count": 4,
-      "previous_count": 11,
-      "share": 0.5,
-      "previous_share": 0.8461538461538461,
+      "count": 2,
+      "previous_count": 6,
+      "share": 0.3333333333333333,
+      "previous_share": 0.8571428571428571,
       "articles": [
-        {
-          "id": "48e8c4fa1d38abcc362ebb34",
-          "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58094&page=1",
-          "title": "한국 커뮤니티 Lancaster 평가",
-          "first_included_at": "2026-11-30T09:00:00+09:00",
-          "topics": [],
-          "origins": [
-            "community"
-          ],
-          "briefings": [
-            {
-              "id": "2026-11-30",
-              "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
-              "published_at": "2026-11-30T09:00:00+09:00",
-              "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
-              "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
-              "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
-            }
-          ],
-          "evidence": [],
-          "rule_version": "1"
-        },
-        {
-          "id": "3afe1e8822204b8a98bb08ba",
-          "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58155&t=cv",
-          "title": "한국 커뮤니티의 다음 시즌 예고 대기",
-          "first_included_at": "2026-11-30T09:00:00+09:00",
-          "topics": [],
-          "origins": [
-            "community"
-          ],
-          "briefings": [
-            {
-              "id": "2026-11-30",
-              "title": "공식 3건 · 커뮤니티 8건 · 루머 2건",
-              "subtitle": "Cleaver 목표 약 92% · Labor of Love D-1 · SteamDB 변경 추적",
-              "published_at": "2026-11-30T09:00:00+09:00",
-              "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.json",
-              "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/11/2026-11-30.html",
-              "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
-            }
-          ],
-          "evidence": [],
-          "rule_version": "1"
-        },
         {
           "id": "72c40bbdcf1c84bc8ccbd38a",
           "url": "https://store.steampowered.com/news/app/594650/view/685272339021037644",
@@ -312,5 +266,5 @@
   ],
   "latest_briefing_at": "2026-12-05T09:00:00+09:00",
   "source_sha": "5d617c1c82caf5e4b158d1ea1366067f1bf730ed",
-  "source_checked_at": "2026-12-06T14:43:38Z"
+  "source_checked_at": "2026-12-06T15:13:37Z"
 }

@@ -2,41 +2,6 @@
   "schema_version": "1.0",
   "articles": [
     {
-      "id": "1808ba752d7dbf1415fc56ab",
-      "url": "https://reddit.com/comments/1w9fnq1",
-      "title": "🇺🇸 북미 / 글로벌 · Blood Testament Eve와 출시 직전 분위기",
-      "first_included_at": "2026-09-08T12:45:00+09:00",
-      "topics": [
-        "events"
-      ],
-      "origins": [
-        "community"
-      ],
-      "briefings": [
-        {
-          "id": "2026-09-08",
-          "title": "공식 3건 · 커뮤니티 8건 · 유출 1건",
-          "subtitle": "Blood Testament 배포일 · Update 2.9 · 서버 점검 · 지역별 화제",
-          "published_at": "2026-09-08T12:45:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-08.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-08.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        }
-      ],
-      "evidence": [
-        {
-          "topic": "events",
-          "briefing_id": "2026-09-08",
-          "title": "🇺🇸 북미 / 글로벌 · Blood Testament Eve와 출시 직전 분위기",
-          "terms": [
-            "이벤트",
-            "blood testament"
-          ]
-        }
-      ],
-      "rule_version": "1"
-    },
-    {
       "id": "63b4e4c0917b655303f62da3",
       "url": "https://huntshowdown.com/news/blood-testament-has-arrived",
       "title": "Blood Moon · Chupacabra · Siphon · Burgess",
@@ -5576,36 +5541,6 @@
     }
   ],
   "excluded": [
-    {
-      "briefing_id": "2026-09-08",
-      "title": "Update 2.9 + Blood Testament 배포",
-      "url": "https://steamcommunity.com/app/594650/announcements/",
-      "reason": "unidentified_article"
-    },
-    {
-      "briefing_id": "2026-09-08",
-      "title": "🇰🇷 한국 · 서버 점검 시간과 91.2GB 업데이트",
-      "url": "https://steamcommunity.com/app/594650/announcements/?l=koreana",
-      "reason": "unidentified_article"
-    },
-    {
-      "briefing_id": "2026-09-08",
-      "title": "🇯🇵 일본 · Blood Testament 개시와 로드맵 확인",
-      "url": "https://steamcommunity.com/app/594650/announcements/?l=japanese",
-      "reason": "unidentified_article"
-    },
-    {
-      "briefing_id": "2026-09-08",
-      "title": "🇨🇳 중국 · 신규 몬스터와 Burgess 기대",
-      "url": "https://steamcommunity.com/app/594650/announcements/?l=schinese",
-      "reason": "unidentified_article"
-    },
-    {
-      "briefing_id": "2026-09-08",
-      "title": "🇩🇪 독일 / 유럽 · 점검 시각·MMR·Fair Play 개편",
-      "url": "https://steamcommunity.com/app/594650/announcements/?l=german",
-      "reason": "unidentified_article"
-    },
     {
       "briefing_id": "2026-09-12",
       "title": "Stage 3 돌파 — Bloodskin이 실제 사냥감으로 등장",
