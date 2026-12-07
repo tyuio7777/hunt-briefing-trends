@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T14:43:37Z",
+  "generated_at": "2026-12-07T15:13:37Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -238,43 +238,6 @@
       "kind": "play",
       "participation": "게임 내 이벤트 참여. 개별 보상·진행 조건은 공식 안내 확인.",
       "platforms": "플랫폼별 상세 조건은 공식 안내 확인",
-      "date_basis": "announced_date"
-    },
-    {
-      "event_id": "hunt-dlc-sage-of-joseon-release",
-      "title": "Sage of Joseon DLC 출시",
-      "summary": "조선 테마 헌터와 무기 외형을 포함한 DLC 출시일입니다.",
-      "start_date": "2026-09-09",
-      "end_date": "2026-09-09",
-      "source_url": "https://store.steampowered.com/app/4730770/Hunt_Showdown_1896__Sage_of_Joseon/",
-      "status": "confirmed",
-      "start_at": null,
-      "end_at": null,
-      "briefings": [
-        {
-          "id": "2026-09-14",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Bloodskin 해금 후 실전 검증 · 순간이동 폭발물 판정 · 첫 주말 공략 확산",
-          "published_at": "2026-09-14T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-14.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-14.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        },
-        {
-          "id": "2026-09-12",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Bloodskin 정식 해금 · Stage 3 완료 · Hotfix 2.9.0.1 · Sage of Joseon",
-          "published_at": "2026-09-12T20:44:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-12.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-12.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        }
-      ],
-      "checked_at": "2026-09-14T09:00:00+09:00",
-      "supplemental": false,
-      "kind": "other",
-      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
-      "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
     },
     {
@@ -1599,5 +1562,5 @@
     }
   ],
   "source_sha": "5d617c1c82caf5e4b158d1ea1366067f1bf730ed",
-  "source_checked_at": "2026-12-07T14:43:37Z"
+  "source_checked_at": "2026-12-07T15:13:37Z"
 }
