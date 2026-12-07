@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T15:13:38Z",
-  "source_checked_at": "2026-12-07T15:13:38Z",
+  "generated_at": "2026-12-07T15:43:38Z",
+  "source_checked_at": "2026-12-07T15:43:38Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1851095567587729",
+      "title": "Server Downtime Announcement",
+      "published_at": "2026-12-07T15:00:45Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587729"
+    },
     {
       "id": "1851095567569342",
       "title": "Dev Stream Live Now",
@@ -119,12 +125,6 @@
       "title": "Crytek Autumn Sale | Hunt and DLCs up to 65% Off",
       "published_at": "2026-10-02T16:37:54Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656387017"
-    },
-    {
-      "id": "1845383656382009",
-      "title": "Blood Testament Chapter 2 | Developer Live Stream",
-      "published_at": "2026-10-01T16:01:33Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656382009"
     }
   ]
 }
