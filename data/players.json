@@ -1,29 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T07:43:37Z",
+  "generated_at": "2026-12-07T08:13:44Z",
   "status": "ok",
   "source_url": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=594650",
   "scope": "steam_global_online",
   "interval_minutes": 30,
   "collection_started_at": "2026-10-16T06:35:23Z",
-  "last_observed_at": "2026-12-07T07:43:37Z",
+  "last_observed_at": "2026-12-07T08:13:44Z",
   "points": [
-    {
-      "observed_at": "2026-11-07T07:43:39Z",
-      "slot": "2026-11-07T07:43:00Z",
-      "count": 13718,
-      "trigger": "workflow_dispatch",
-      "schedule": "13,43 * * * *",
-      "run_id": "42352462408"
-    },
-    {
-      "observed_at": "2026-11-07T08:13:36Z",
-      "slot": "2026-11-07T08:13:00Z",
-      "count": 14086,
-      "trigger": "workflow_dispatch",
-      "schedule": "13,43 * * * *",
-      "run_id": "42354551831"
-    },
     {
       "observed_at": "2026-11-07T08:43:36Z",
       "slot": "2026-11-07T08:43:00Z",
@@ -11439,6 +11423,14 @@
       "trigger": "workflow_dispatch",
       "schedule": "13,43 * * * *",
       "run_id": "47774151828"
+    },
+    {
+      "observed_at": "2026-12-07T08:13:44Z",
+      "slot": "2026-12-07T08:13:00Z",
+      "count": 9198,
+      "trigger": "workflow_dispatch",
+      "schedule": "13,43 * * * *",
+      "run_id": "47778391412"
     }
   ],
   "heatmap_ready": true,
@@ -11542,14 +11534,14 @@
     {
       "weekday": 0,
       "hour": 16,
-      "count": 9,
-      "median": 7127
+      "count": 8,
+      "median": 7186.5
     },
     {
       "weekday": 0,
       "hour": 17,
       "count": 8,
-      "median": 7678.0
+      "median": 7721.0
     },
     {
       "weekday": 0,
