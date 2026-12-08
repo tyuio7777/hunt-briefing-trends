@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T09:43:39Z",
-  "source_checked_at": "2026-12-08T09:43:39Z",
+  "generated_at": "2026-12-08T10:13:37Z",
+  "source_checked_at": "2026-12-08T10:13:37Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1851095567590640",
+      "title": "2.10 Carrion's Call Patch Notes",
+      "published_at": "2026-12-08T10:00:42Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590640"
+    },
     {
       "id": "1851095567587729",
       "title": "Server Downtime Announcement",
@@ -119,12 +125,6 @@
       "title": "Player Survey 2026 | Reminder | Hunt: Showdown 1896",
       "published_at": "2026-10-04T20:50:06Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656392039"
-    },
-    {
-      "id": "1845383656387017",
-      "title": "Crytek Autumn Sale | Hunt and DLCs up to 65% Off",
-      "published_at": "2026-10-02T16:37:54Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656387017"
     }
   ]
 }
