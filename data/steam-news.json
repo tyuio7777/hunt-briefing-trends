@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T10:43:38Z",
-  "source_checked_at": "2026-12-08T10:43:38Z",
+  "generated_at": "2026-12-08T11:13:38Z",
+  "source_checked_at": "2026-12-08T11:13:38Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1851095567590801",
+      "title": "2.10 Carrion's Call is available now!",
+      "published_at": "2026-12-08T10:55:35Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590801"
+    },
     {
       "id": "1851095567590640",
       "title": "2.10 Carrion's Call Patch Notes",
@@ -119,12 +125,6 @@
       "title": "Update 2.9.1 Patch Notes",
       "published_at": "2026-10-05T10:07:32Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656393043"
-    },
-    {
-      "id": "1845383656392039",
-      "title": "Player Survey 2026 | Reminder | Hunt: Showdown 1896",
-      "published_at": "2026-10-04T20:50:06Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656392039"
     }
   ]
 }
