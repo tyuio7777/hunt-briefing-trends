@@ -1,8 +1,8 @@
 {
   "issue": {
     "id": "2026-12-09",
-    "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-    "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+    "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+    "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
     "published_at": "2026-12-09T09:00:00+09:00",
     "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
     "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
@@ -10,18 +10,18 @@
   },
   "document": {
     "date": "2026-12-09",
-    "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-    "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+    "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+    "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
     "subject": "[주간 브리핑] Hunt: Showdown 커뮤니티·유출 동향 - 2026.12.09",
     "published_at": "2026-12-09T09:00:00+09:00",
-    "summary": "Update 2.10 적용, Pearl DLC 출시, Winter's Gift 보상과 안정성 이슈를 추적합니다.",
+    "summary": "Update 2.10 적용, Pearl DLC 출시 예정, Winter's Gift 보상과 안정성 이슈를 추적합니다.",
     "hero": {
       "alt": "Carrion's Call 공식 이벤트 트레일러",
       "url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
     },
     "stats": {
       "official": 6,
-      "community": 7,
+      "community": 6,
       "leak": 0,
       "rumor": 2
     },
@@ -183,7 +183,8 @@
         "title": "Update 2.10 적용",
         "source_urls": [
           "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
-          "https://www.huntshowdown.com/news/answer-the-carrion-s-call"
+          "https://www.huntshowdown.com/news/answer-the-carrion-s-call",
+          "https://store.steampowered.com/news/app/594650/view/685272339021038130"
         ]
       },
       {
@@ -216,7 +217,8 @@
         "category": "official",
         "title": "PC DLL 임시 빌드",
         "source_urls": [
-          "https://steamcommunity.com/app/594650/announcements/"
+          "https://steamcommunity.com/app/594650/announcements/",
+          "https://steamdb.info/patchnotes/27237745/"
         ]
       },
       {
@@ -253,22 +255,6 @@
         ]
       },
       {
-        "id": "youtube-psychoghost",
-        "category": "community",
-        "title": "Psychoghost 영상",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=PAcPYEmOeiw"
-        ]
-      },
-      {
-        "id": "youtube-rexnor",
-        "category": "community",
-        "title": "REXNOR 영상",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=na67cXkn1uc"
-        ]
-      },
-      {
         "id": "youtube-toxic",
         "category": "community",
         "title": "Toxic Pancake 영상",
@@ -277,11 +263,11 @@
         ]
       },
       {
-        "id": "community-japan",
+        "id": "community-korea-bot-lobby",
         "category": "community",
-        "title": "일본 Steam 반응",
+        "title": "한국 커뮤니티 · 봇 혼합 로비 구분 질문",
         "source_urls": [
-          "https://steamcommunity.com/app/594650?l=japanese"
+          "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58401&page=1"
         ]
       },
       {
@@ -301,6 +287,14 @@
           "https://www.huntshowdown.com/news/answer-the-carrion-s-call",
           "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes"
         ]
+      },
+      {
+        "id": "youtube-rachtaz",
+        "category": "community",
+        "title": "RachtaZ · Carrion's Call & Update 2.10 Overview",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=JQpPJIrw6jI"
+        ]
       }
     ],
     "source_urls": [
@@ -315,20 +309,14 @@
       "https://www.reddit.com/r/HuntShowdown/comments/1yftymc/210_carrions_call_patch_notes/",
       "https://www.reddit.com/r/HuntShowdown/comments/1yfur7j/update_210_carrions_call_is_live_now/",
       "https://www.reddit.com/r/HuntShowdown/comments/1yg4p51/does_the_new_event_feel_empty_or_am_i_missing/",
-      "https://www.youtube.com/watch?v=PAcPYEmOeiw",
-      "https://www.youtube.com/watch?v=na67cXkn1uc",
       "https://www.youtube.com/watch?v=dJ6vh0vH8FA",
       "https://www.youtube.com/watch?v=U9kmB2ztl3w",
       "https://beforethehunt.com/en/news/yt-U9kmB2ztl3w-carrion-s-call-changes-what-you-can-loot-from-a-downed-hunte",
       "https://steamcommunity.com/games/594650/announcements/detail/685271704309599181",
       "https://bayouledger.com/",
-      "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
       "https://www.reddit.com/r/HuntShowdown/comments/1yb5qqi/carrions_call_livestream_highlights/",
       "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58111&page=1",
       "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58107&page=1",
-      "https://www.youtube.com/watch?v=PAcPYEmOeiw",
-      "https://www.youtube.com/watch?v=na67cXkn1uc",
-      "https://www.youtube.com/watch?v=29lAHBschyw",
       "https://steamdb.info/sub/155279/history/",
       "https://store.crytek.com/",
       "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
@@ -338,7 +326,11 @@
       "https://steamcommunity.com/app/594650/allnews?l=english",
       "https://store.steampowered.com/news/app/594650/view/685272339021037644",
       "https://steamdb.info/app/594650/info/",
-      "https://steamdb.info/app/770720/config/"
+      "https://steamdb.info/app/770720/config/",
+      "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58401&page=1",
+      "https://www.youtube.com/watch?v=JQpPJIrw6jI",
+      "https://steamdb.info/patchnotes/27237745/",
+      "https://store.steampowered.com/news/app/594650/view/685272339021038130"
     ]
   }
 }

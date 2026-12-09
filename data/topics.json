@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T00:43:37Z",
+  "generated_at": "2026-12-09T01:13:36Z",
   "status": "ok",
   "scope": "briefing_sources",
   "from_date": "2026-12-03",
   "through_date": "2026-12-09",
   "previous_from_date": "2026-11-26",
-  "total": 11,
+  "total": 14,
   "previous_total": 8,
   "small_sample": true,
   "excluded_total": 67,
-  "registry_total": 152,
+  "registry_total": 155,
   "topics": [
     {
       "id": "events",
       "name": "이벤트·신규 콘텐츠",
       "count": 5,
       "previous_count": 0,
-      "share": 0.45454545454545453,
+      "share": 0.35714285714285715,
       "previous_share": 0.0,
       "articles": [
         {
@@ -147,8 +147,8 @@
           "briefings": [
             {
               "id": "2026-12-09",
-              "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
               "published_at": "2026-12-09T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
@@ -190,8 +190,8 @@
           "briefings": [
             {
               "id": "2026-12-09",
-              "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
               "published_at": "2026-12-09T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
@@ -259,9 +259,9 @@
     {
       "id": "unclassified",
       "name": "미분류",
-      "count": 6,
+      "count": 9,
       "previous_count": 6,
-      "share": 0.5454545454545454,
+      "share": 0.6428571428571429,
       "previous_share": 0.75,
       "articles": [
         {
@@ -311,6 +311,29 @@
           "rule_version": "1"
         },
         {
+          "id": "e1b03a1eb1d23bd1cd5655bc",
+          "url": "https://store.steampowered.com/news/app/594650/view/685272339021038130",
+          "title": "Update 2.10 적용",
+          "first_included_at": "2026-12-09T09:00:00+09:00",
+          "topics": [],
+          "origins": [
+            "official"
+          ],
+          "briefings": [
+            {
+              "id": "2026-12-09",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
+              "published_at": "2026-12-09T09:00:00+09:00",
+              "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+              "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+              "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+            }
+          ],
+          "evidence": [],
+          "rule_version": "1"
+        },
+        {
           "id": "338956231b8d971f15091940",
           "url": "https://reddit.com/comments/1yftymc",
           "title": "2.10 반응",
@@ -322,8 +345,8 @@
           "briefings": [
             {
               "id": "2026-12-09",
-              "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
               "published_at": "2026-12-09T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
@@ -345,8 +368,8 @@
           "briefings": [
             {
               "id": "2026-12-09",
-              "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
               "published_at": "2026-12-09T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
@@ -368,8 +391,8 @@
           "briefings": [
             {
               "id": "2026-12-09",
-              "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
               "published_at": "2026-12-09T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
@@ -391,8 +414,54 @@
           "briefings": [
             {
               "id": "2026-12-09",
-              "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
-              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
+              "published_at": "2026-12-09T09:00:00+09:00",
+              "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+              "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+              "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+            }
+          ],
+          "evidence": [],
+          "rule_version": "1"
+        },
+        {
+          "id": "a2de195a20f57ab32ae38e07",
+          "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58401&page=1",
+          "title": "한국 커뮤니티 · 봇 혼합 로비 구분 질문",
+          "first_included_at": "2026-12-09T09:00:00+09:00",
+          "topics": [],
+          "origins": [
+            "community"
+          ],
+          "briefings": [
+            {
+              "id": "2026-12-09",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
+              "published_at": "2026-12-09T09:00:00+09:00",
+              "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+              "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+              "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+            }
+          ],
+          "evidence": [],
+          "rule_version": "1"
+        },
+        {
+          "id": "ac5eac1f0c6208b51390ed32",
+          "url": "https://youtube.com/watch?v=JQpPJIrw6jI",
+          "title": "RachtaZ · Carrion's Call & Update 2.10 Overview",
+          "first_included_at": "2026-12-09T09:00:00+09:00",
+          "topics": [],
+          "origins": [
+            "community"
+          ],
+          "briefings": [
+            {
+              "id": "2026-12-09",
+              "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
+              "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
               "published_at": "2026-12-09T09:00:00+09:00",
               "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
               "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
@@ -406,6 +475,6 @@
     }
   ],
   "latest_briefing_at": "2026-12-09T09:00:00+09:00",
-  "source_sha": "04dcb8368b99b2d93ef0d24c199ad0390242deac",
-  "source_checked_at": "2026-12-09T00:43:37Z"
+  "source_sha": "04e8ac78d33489483fe5d58560928c5fd4ab30f4",
+  "source_checked_at": "2026-12-09T01:13:36Z"
 }
