@@ -311,6 +311,19 @@ def normalize_event(raw, issue=None, checked_at=None):
         raise ValueError("Reversed event times")
     event.update(start_date=str(ks), end_date=str(ke), briefings=[issue] if issue else [],
         checked_at=checked_at or (issue or {}).get("published_at"), supplemental=issue is None)
+    # Explicit semantic type is authoritative; do not infer a season from a long date span alone.
+    event_type = event.get("event_type")
+    if event_type is not None and event_type not in ("season", "period", "milestone"):
+        raise ValueError("Invalid event_type")
+    for field in ("start_date_status", "end_date_status"):
+        if field in event and event[field] not in ("confirmed", "tentative"):
+            raise ValueError("Invalid date confidence")
+    if event_type == "season" and event["status"] != "cancelled":
+        if ke <= ks:
+            raise ValueError("Season event requires a multi-day range")
+        if event.get("kind", "play") != "play":
+            raise ValueError("Season event must be a play opportunity")
+        event["kind"] = "play"
     event.setdefault("kind", "other")
     event.setdefault("participation", "참여·보상 조건은 공식 출처에서 확인해 주세요.")
     event.setdefault("platforms", "플랫폼별 조건 확인 필요")
@@ -325,6 +338,8 @@ def events_feed(snapshots, supplements, now):
         for raw in snap["document"].get("calendar_events", []):
             try: event = normalize_event(raw, snap["issue"])
             except (ValueError, TypeError):
+                if raw.get("event_type") == "season":
+                    raise  # Do not publish a successful feed that silently drops a season.
                 invalid += 1
                 continue
             key = aliases.get(event["event_id"], event["event_id"])
