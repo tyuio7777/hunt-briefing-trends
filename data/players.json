@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T01:13:37Z",
+  "generated_at": "2026-12-09T01:42:10Z",
   "status": "ok",
   "source_url": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=594650",
   "scope": "steam_global_online",
@@ -11818,8 +11818,8 @@
     {
       "weekday": 2,
       "hour": 10,
-      "count": 9,
-      "median": 7070
+      "count": 8,
+      "median": 7064.5
     },
     {
       "weekday": 2,

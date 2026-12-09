@@ -110,12 +110,18 @@
       },
       {
         "event_id": "hunt-carrions-call-start",
-        "title": "Carrion's Call 시작",
-        "summary": "Hunt: Showdown 1896의 Carrion's Call 이벤트와 Update 2.10 적용이 시작되는 공식 일정입니다. 종료일은 아직 공개되지 않았습니다.",
+        "title": "Carrion's Call",
+        "summary": "2026-12-08 공식 개시된 Carrion's Call 시즌 이벤트입니다. 종료 예정일 2027-03-22는 Crytek Store 및 Bayou Index 기준이며 공식 스토어 시작일 표기 불일치로 잠정입니다.",
         "start_date": "2026-12-08",
-        "end_date": "2026-12-08",
-        "source_url": "https://steamcommunity.com/games/594650/announcements/detail/685271704309599181",
-        "status": "confirmed"
+        "end_date": "2027-03-22",
+        "source_url": "https://bayouindex.com/events/carrions-call/",
+        "status": "confirmed",
+        "kind": "play",
+        "event_type": "season",
+        "start_date_status": "confirmed",
+        "end_date_status": "tentative",
+        "participation": "게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.",
+        "platforms": "PC / PS5 / Xbox Series X|S"
       },
       {
         "event_id": "hunt-update-2-10-release",

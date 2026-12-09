@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T01:13:36Z",
+  "generated_at": "2026-12-09T01:42:09Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -1522,12 +1522,18 @@
     },
     {
       "event_id": "hunt-carrions-call-start",
-      "title": "Carrion's Call 시작",
-      "summary": "Carrion's Call의 공식 시작 일정입니다. 종료일은 미공개입니다.",
+      "title": "Carrion's Call",
+      "summary": "2026-12-08 공식 개시된 Carrion's Call 시즌 이벤트입니다. 종료 예정일 2027-03-22는 Crytek Store 및 Bayou Index 기준이며 공식 스토어 시작일 표기 불일치로 잠정입니다.",
       "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "source_url": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "end_date": "2027-03-22",
+      "source_url": "https://bayouindex.com/events/carrions-call/",
       "status": "confirmed",
+      "kind": "play",
+      "event_type": "season",
+      "start_date_status": "confirmed",
+      "end_date_status": "tentative",
+      "participation": "게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.",
+      "platforms": "PC / PS5 / Xbox Series X|S",
       "start_at": null,
       "end_at": null,
       "briefings": [
@@ -1561,9 +1567,6 @@
       ],
       "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
-      "kind": "other",
-      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
-      "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
     },
     {
@@ -1706,6 +1709,6 @@
       "date_basis": "announced_date"
     }
   ],
-  "source_sha": "04e8ac78d33489483fe5d58560928c5fd4ab30f4",
-  "source_checked_at": "2026-12-09T01:13:36Z"
+  "source_sha": "e5f1c7be6ac6b8d8030648dbaa04a91dbfdd8616",
+  "source_checked_at": "2026-12-09T01:42:09Z"
 }
