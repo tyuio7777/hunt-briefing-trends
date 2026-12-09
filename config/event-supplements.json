@@ -52,6 +52,11 @@
       "kind": "watch",
       "participation": "무료 시청 시간 보상과 유료 Support a Streamer 신규 구독 보상은 별도 조건으로 확인. 두 보상 조건을 동일하게 취급하지 않음.",
       "platforms": "Twitch / Hunt: Showdown 1896"
+    },
+    "hunt-carrions-call-start": {
+      "kind": "play",
+      "participation": "게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.",
+      "platforms": "PC / PS5 / Xbox Series X|S"
     }
   }
 }
