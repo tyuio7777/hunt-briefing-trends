@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T23:43:36Z",
+  "generated_at": "2026-12-09T00:13:38Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -16,6 +16,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -233,7 +242,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/a2d4b282dd0c69c259b69514e75bffe727ccba6f.png"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "play",
       "participation": "게임 내 이벤트 참여. 개별 보상·진행 조건은 공식 안내 확인.",
@@ -829,6 +838,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
           "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
@@ -910,7 +928,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -928,6 +946,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -1019,7 +1046,7 @@
           "hero_image_url": "https://www.huntshowdown.com/files/releasenotes/Blog_1920x108070.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1037,6 +1064,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -1092,7 +1128,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1111,6 +1147,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
           "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
@@ -1156,7 +1201,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1175,6 +1220,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
           "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
@@ -1220,7 +1274,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1239,6 +1293,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
           "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
@@ -1275,7 +1338,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1294,6 +1357,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
           "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
@@ -1312,7 +1384,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1330,6 +1402,15 @@
       "end_at": "2026-11-30T18:00:00Z",
       "start_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -1367,7 +1448,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1386,6 +1467,15 @@
       "end_at": "2026-12-02T20:30:00Z",
       "briefings": [
         {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
           "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
@@ -1395,7 +1485,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1403,16 +1493,53 @@
       "date_basis": "timestamp_kst"
     },
     {
+      "event_id": "hunt-reap-the-harvest-stage-5-reward-unlock",
+      "title": "Reap the Harvest Stage 5 보상 해금 (커뮤니티 기록)",
+      "summary": "커뮤니티 위키 기록이며 별도 공식 완료 공지가 없어 tentative입니다.",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+      "status": "tentative",
+      "start_at": null,
+      "end_at": null,
+      "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "checked_at": "2026-12-09T09:00:00+09:00",
+      "supplemental": false,
+      "kind": "other",
+      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
+      "platforms": "플랫폼별 조건 확인 필요",
+      "date_basis": "announced_date"
+    },
+    {
       "event_id": "hunt-carrions-call-start",
       "title": "Carrion's Call 시작",
-      "summary": "Hunt: Showdown 1896의 Carrion's Call 이벤트와 Update 2.10 적용이 시작되는 공식 일정입니다. 종료일은 아직 공개되지 않았습니다.",
+      "summary": "Carrion's Call의 공식 시작 일정입니다. 종료일은 미공개입니다.",
       "start_date": "2026-12-08",
       "end_date": "2026-12-08",
-      "source_url": "https://steamcommunity.com/games/594650/announcements/detail/685271704309599181",
+      "source_url": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
       "status": "confirmed",
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -1432,7 +1559,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1442,14 +1569,23 @@
     {
       "event_id": "hunt-update-2-10-release",
       "title": "Update 2.10 적용",
-      "summary": "루팅 개편, 밸런스 조정, CryID 친구 알파와 다수의 버그 수정이 포함된 Update 2.10 적용일입니다.",
+      "summary": "CryID·시체 루팅·반 별 MMR·116개 수정이 포함된 적용일입니다.",
       "start_date": "2026-12-08",
       "end_date": "2026-12-08",
-      "source_url": "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+      "source_url": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
       "status": "confirmed",
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -1460,12 +1596,40 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
       "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
+    },
+    {
+      "event_id": "hunt-update-2-10-server-downtime-2026-12-08",
+      "title": "Update 2.10 서버 점검 시작",
+      "summary": "Update 2.10 배포 점검입니다. 예상 4시간은 확정 종료로 저장하지 않았습니다.",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "source_url": "https://steamcommunity.com/app/594650/announcements/",
+      "status": "confirmed",
+      "start_at": "2026-12-08T08:00:00Z",
+      "end_at": null,
+      "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "checked_at": "2026-12-09T09:00:00+09:00",
+      "supplemental": false,
+      "kind": "other",
+      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
+      "platforms": "플랫폼별 조건 확인 필요",
+      "date_basis": "timestamp_kst"
     },
     {
       "event_id": "hunt-pearl-of-the-bayou-dlc-release",
@@ -1473,11 +1637,20 @@
       "summary": "Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.",
       "start_date": "2026-12-09",
       "end_date": "2026-12-09",
-      "source_url": "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+      "source_url": "https://steamdb.info/app/5308200/",
       "status": "confirmed",
-      "start_at": null,
+      "start_at": "2026-12-09T14:00:00Z",
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -1488,12 +1661,12 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
       "platforms": "플랫폼별 조건 확인 필요",
-      "date_basis": "announced_date"
+      "date_basis": "timestamp_kst"
     },
     {
       "event_id": "hunt-carrions-call-winters-gift-start",
@@ -1501,11 +1674,20 @@
       "summary": "Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.",
       "start_date": "2026-12-15",
       "end_date": "2026-12-15",
-      "source_url": "https://www.youtube.com/watch?v=U9kmB2ztl3w",
+      "source_url": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
       "status": "confirmed",
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-09",
+          "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+          "published_at": "2026-12-09T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-05",
           "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
@@ -1516,7 +1698,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-05T09:00:00+09:00",
+      "checked_at": "2026-12-09T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1524,6 +1706,6 @@
       "date_basis": "announced_date"
     }
   ],
-  "source_sha": "582d4b545e93dd34c8257b5204e34f30e544bab3",
-  "source_checked_at": "2026-12-08T23:43:36Z"
+  "source_sha": "04dcb8368b99b2d93ef0d24c199ad0390242deac",
+  "source_checked_at": "2026-12-09T00:13:38Z"
 }
