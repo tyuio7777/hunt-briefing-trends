@@ -422,34 +422,6 @@
       "date_basis": "announced_date"
     },
     {
-      "event_id": "hunt-blood-testament-stage-3-bloodskin-unlock",
-      "title": "Stage 3 완료 · Bloodskin 해금",
-      "summary": "Make Them Bleed Stage 3 완료로 Bloodskin이 해금된 날입니다. 정확한 해금 시각은 기록하지 않았습니다.",
-      "start_date": "2026-09-11",
-      "end_date": "2026-09-11",
-      "source_url": "https://steamcommunity.com/app/594650/announcements/",
-      "status": "confirmed",
-      "start_at": null,
-      "end_at": null,
-      "briefings": [
-        {
-          "id": "2026-09-14",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Bloodskin 해금 후 실전 검증 · 순간이동 폭발물 판정 · 첫 주말 공략 확산",
-          "published_at": "2026-09-14T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-14.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-14.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        }
-      ],
-      "checked_at": "2026-09-14T09:00:00+09:00",
-      "supplemental": false,
-      "kind": "other",
-      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
-      "platforms": "플랫폼별 조건 확인 필요",
-      "date_basis": "announced_date"
-    },
-    {
       "event_id": "hunt-written-in-blood-story-challenge-release",
       "title": "Written in Blood 무료 스토리 챌린지 공개",
       "summary": "Bloodskin 전투와 Blood Testament 서사를 잇는 무료 Story Challenge가 공개된 날입니다.",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_bytes": 1533436,
-  "events": 26,
+  "generated_bytes": 1530650,
+  "events": 25,
   "source_cache_files": 27,
   "detail_days": 90,
   "summary_days": 730,
