@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T15:43:46Z",
-  "source_checked_at": "2026-12-09T15:43:46Z",
+  "generated_at": "2026-12-09T16:13:44Z",
+  "source_checked_at": "2026-12-09T16:13:44Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1851729137110891",
+      "title": "DLC Pearl of the Bayou is out now",
+      "published_at": "2026-12-09T15:37:17Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110891"
+    },
     {
       "id": "1851095567592503",
       "title": "UPDATED: Temporary solution for players with blocked DLLs",
@@ -119,12 +125,6 @@
       "title": "🩸Bound by Blood ❤️| Out Now!",
       "published_at": "2026-10-07T17:28:58Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067926924"
-    },
-    {
-      "id": "1845383656396729",
-      "title": "Blood Testament Chapter 2 Patch Notes",
-      "published_at": "2026-10-06T14:59:11Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396729"
     }
   ]
 }
