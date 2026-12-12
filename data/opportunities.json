@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T23:43:36Z",
+  "generated_at": "2026-12-12T00:13:38Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -16,6 +16,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
@@ -231,18 +240,9 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-21.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-21.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/71ff8ae6879ab37eb0c3505d571285bc3ebe028a.png"
-        },
-        {
-          "id": "2026-09-19",
-          "title": "공식 3건 · 커뮤니티 4건 · 루머 2건",
-          "subtitle": "Hotfix 2.9.0.3 · Written in Blood · Bloodskin 공략·서버 이슈",
-          "published_at": "2026-09-19T09:03:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-19.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-19.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/a2d4b282dd0c69c259b69514e75bffe727ccba6f.png"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "play",
       "participation": "게임 내 이벤트 참여. 개별 보상·진행 조건은 공식 안내 확인.",
@@ -810,6 +810,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -900,7 +909,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -918,6 +927,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
@@ -1018,7 +1036,7 @@
           "hero_image_url": "https://www.huntshowdown.com/files/releasenotes/Blog_1920x108070.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1036,6 +1054,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
@@ -1100,7 +1127,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1119,6 +1146,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1173,7 +1209,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1192,6 +1228,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1246,7 +1291,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1265,6 +1310,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1310,7 +1364,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1329,6 +1383,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1356,7 +1419,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1374,6 +1437,15 @@
       "end_at": "2026-11-30T18:00:00Z",
       "start_at": null,
       "briefings": [
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
@@ -1420,7 +1492,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1438,6 +1510,15 @@
       "start_at": "2026-12-02T17:00:00Z",
       "end_at": "2026-12-02T20:30:00Z",
       "briefings": [
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
@@ -1457,7 +1538,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1476,6 +1557,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1485,7 +1575,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1510,6 +1600,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1537,7 +1636,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "date_basis": "announced_date"
     },
@@ -1552,6 +1651,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
@@ -1571,7 +1679,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1590,6 +1698,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1599,7 +1716,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1618,6 +1735,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1636,7 +1762,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1655,6 +1781,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-09",
           "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
           "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
@@ -1673,7 +1808,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-09T09:00:00+09:00",
+      "checked_at": "2026-12-12T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1681,6 +1816,6 @@
       "date_basis": "announced_date"
     }
   ],
-  "source_sha": "afdc4ee3855ad2422dbf3e23d89acd1cd5736fb5",
-  "source_checked_at": "2026-12-11T23:43:36Z"
+  "source_sha": "43666c99149d7f6b771d70004a6a53b90c45c6da",
+  "source_checked_at": "2026-12-12T00:13:38Z"
 }

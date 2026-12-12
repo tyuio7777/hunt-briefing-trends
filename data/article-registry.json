@@ -4637,6 +4637,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [],
@@ -5105,6 +5114,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [],
@@ -5421,6 +5439,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
@@ -5464,6 +5491,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
@@ -5479,6 +5515,14 @@
           "topic": "events",
           "briefing_id": "2026-12-09",
           "title": "Chapter 날짜 추정",
+          "terms": [
+            "chapter"
+          ]
+        },
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-12",
+          "title": "Carrion Chapter 2·3 날짜",
           "terms": [
             "chapter"
           ]
@@ -5526,6 +5570,15 @@
           "published_at": "2026-12-09T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
@@ -5583,7 +5636,9 @@
       "url": "https://youtube.com/watch?v=dJ6vh0vH8FA",
       "title": "Toxic Pancake 영상",
       "first_included_at": "2026-12-09T09:00:00+09:00",
-      "topics": [],
+      "topics": [
+        "events"
+      ],
       "origins": [
         "community"
       ],
@@ -5596,9 +5651,27 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-12",
+          "title": "Toxic Pancake Pearl DLC",
+          "terms": [
+            "dlc"
+          ]
+        }
+      ],
       "rule_version": "1"
     },
     {
@@ -5618,6 +5691,15 @@
           "published_at": "2026-12-09T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
@@ -5641,6 +5723,15 @@
           "published_at": "2026-12-09T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-12",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+          "published_at": "2026-12-12T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
@@ -6022,6 +6113,30 @@
       "briefing_id": "2026-12-09",
       "title": "후속 핫픽스 추정",
       "url": "https://steamdb.info/patchnotes/27119383/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-12",
+      "title": "Pearl of the Bayou 출시 완료",
+      "url": "https://store.steampowered.com/app/5308200",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-12",
+      "title": "PC DLL 수정 빌드",
+      "url": "https://steamcommunity.com/app/594650/announcements/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-12",
+      "title": "SteamDB Build 27282982 추적",
+      "url": "https://steamdb.info/patchnotes/27282982/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-12",
+      "title": "2.10.0.2 버전명·수정 범위",
+      "url": "https://steamdb.info/patchnotes/27282982/",
       "reason": "unidentified_article"
     }
   ]

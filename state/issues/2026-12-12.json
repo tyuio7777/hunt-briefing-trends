@@ -1,0 +1,313 @@
+{
+  "issue": {
+    "id": "2026-12-12",
+    "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+    "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+    "published_at": "2026-12-12T09:00:00+09:00",
+    "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+    "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+    "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+  },
+  "document": {
+    "date": "2026-12-12",
+    "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+    "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+    "subject": "[주간 브리핑] Hunt: Showdown 커뮤니티·유출 동향 - 2026.12.12",
+    "published_at": "2026-12-12T09:00:00+09:00",
+    "summary": "Carrion's Call 첫 주말, PC DLL 수정 빌드, Pearl DLC 출시와 Winter's Gift 준비를 추적합니다.",
+    "hero": {
+      "alt": "Carrion's Call 공식 이벤트 트레일러",
+      "url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+    },
+    "stats": {
+      "official": 5,
+      "community": 7,
+      "leak": 0,
+      "rumor": 2
+    },
+    "calendar_events": [
+      {
+        "event_id": "hunt-blood-testament",
+        "title": "Blood Testament",
+        "summary": "Hunt: Showdown 1896의 Blood Testament 이벤트 진행 기간입니다.",
+        "start_date": "2026-09-08",
+        "end_date": "2026-12-08",
+        "source_url": "https://store.crytek.com/",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-blood-testament-chapter-3-start",
+        "title": "Blood Testament Chapter 3 적용",
+        "summary": "Lancaster·Cleaver 보상 구조, Fair Play Follow Up, 유럽 High-Ping Queue 시험이 포함된 Chapter 3 적용일입니다.",
+        "start_date": "2026-11-03",
+        "end_date": "2026-11-03",
+        "source_url": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-as-the-crow-carves-legacy-chronicle-launch",
+        "title": "As the Crow Carves 시작 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키와 11월 3일 당시 이용자 기록이 가리키는 인게임 시작일입니다. 공식 개시일과 시각은 확인되지 않았습니다.",
+        "start_date": "2026-11-03",
+        "end_date": "2026-11-03",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Lore/As_the_Crow_Carves",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-start",
+        "title": "Reap the Harvest 개시 (공식 안내 기준)",
+        "summary": "Crytek의 공식 행사 이미지에 적힌 11월 17일을 기록합니다. 정확한 서버 개시 시각은 확인되지 않았습니다.",
+        "start_date": "2026-11-17",
+        "end_date": "2026-11-17",
+        "source_url": "https://www.reddit.com/r/HuntShowdown/comments/1xypiik/reap_the_harvest_live_now/",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-emergency-backend-maintenance-2026-11-20",
+        "title": "긴급 백엔드 점검",
+        "summary": "데이터센터 제공업체의 예기치 않은 긴급 작업으로 지역 변경 문제와 높은 패킷 손실이 발생한 점검입니다.",
+        "start_date": "2026-11-20",
+        "end_date": "2026-11-20",
+        "source_url": "https://steamcommunity.com/games/594650/announcements/detail/685271070563894007",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-stage-2-lancaster-unlock",
+        "title": "Reap the Harvest Stage 2 · Lancaster 해금 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키가 기록한 Stage 2 완료 및 Lancaster 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-21",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-stage-3-reward-unlock",
+        "title": "Reap the Harvest Stage 3 보상 해금 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키가 기록한 Stage 3 완료일입니다. 10,000 Hunt Dollars와 2,500 Event Points 보상이 열렸으며 별도 공식 완료 공지는 확인되지 않았습니다.",
+        "start_date": "2026-11-26",
+        "end_date": "2026-11-26",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-steam-awards-labor-of-love-nomination-2026",
+        "title": "Steam Awards · Labor of Love 후보 추천 마감",
+        "summary": "Hunt: Showdown 1896의 Steam Awards Labor of Love 후보 추천 마감입니다. 공식 공지의 11월 30일 10:00 PT를 KST로 변환했습니다.",
+        "start_date": "2026-12-01",
+        "end_date": "2026-12-01",
+        "source_url": "https://steamcommunity.com/app/594650/allnews?l=english",
+        "status": "confirmed",
+        "end_at": "2026-12-01T03:00:00+09:00"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-stage-4-cleaver-unlock",
+        "title": "Reap the Harvest Stage 4 · Lancaster Cleaver 해금 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키가 기록한 Stage 4 완료 및 Lancaster Cleaver 해금일입니다. Crytek의 별도 완료 공지는 확인되지 않아 tentative입니다.",
+        "start_date": "2026-11-29",
+        "end_date": "2026-11-29",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-carrions-call-start",
+        "title": "Carrion's Call",
+        "summary": "2026-12-08 공식 개시된 Carrion's Call 시즌 이벤트입니다. 종료 예정일 2027-03-22는 Crytek Store 및 Bayou Index 기준이며 공식 스토어 시작일 표기 불일치로 잠정입니다.",
+        "start_date": "2026-12-08",
+        "end_date": "2027-03-22",
+        "source_url": "https://bayouindex.com/events/carrions-call/",
+        "status": "confirmed",
+        "kind": "play",
+        "event_type": "season",
+        "start_date_status": "confirmed",
+        "end_date_status": "tentative",
+        "participation": "게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.",
+        "platforms": "PC / PS5 / Xbox Series X|S"
+      },
+      {
+        "event_id": "hunt-update-2-10-release",
+        "title": "Update 2.10 적용",
+        "summary": "CryID·시체 루팅·반 별 MMR·116개 수정이 포함된 적용일입니다.",
+        "start_date": "2026-12-08",
+        "end_date": "2026-12-08",
+        "source_url": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-pearl-of-the-bayou-dlc-release",
+        "title": "Pearl of the Bayou DLC 출시",
+        "summary": "Carrion's Call Chapter 1의 Pearl of the Bayou DLC 출시 일정입니다.",
+        "start_date": "2026-12-09",
+        "end_date": "2026-12-09",
+        "source_url": "https://steamdb.info/app/5308200/",
+        "status": "confirmed",
+        "start_at": "2026-12-09T23:00:00+09:00"
+      },
+      {
+        "event_id": "hunt-carrions-call-winters-gift-start",
+        "title": "Winter's Gift 시작",
+        "summary": "Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.",
+        "start_date": "2026-12-15",
+        "end_date": "2026-12-15",
+        "source_url": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+        "status": "confirmed"
+      },
+      {
+        "event_id": "hunt-carrions-call-developer-livestream-2026-12-02",
+        "title": "Carrion's Call 개발자 방송",
+        "summary": "공식 Steam 이벤트에 공지된 Update 2.10 및 Carrion's Call 개발자 방송 일정입니다. 12월 2일 17:00~20:30 UTC를 KST로 변환했습니다.",
+        "start_date": "2026-12-03",
+        "end_date": "2026-12-03",
+        "source_url": "https://store.steampowered.com/news/app/594650/view/685272339021037644",
+        "status": "confirmed",
+        "start_at": "2026-12-03T02:00:00+09:00",
+        "end_at": "2026-12-03T05:30:00+09:00"
+      },
+      {
+        "event_id": "hunt-reap-the-harvest-stage-5-reward-unlock",
+        "title": "Reap the Harvest Stage 5 보상 해금 (커뮤니티 기록)",
+        "summary": "커뮤니티 위키 기록이며 별도 공식 완료 공지가 없어 tentative입니다.",
+        "start_date": "2026-12-05",
+        "end_date": "2026-12-05",
+        "source_url": "https://huntshowdown.wiki.gg/wiki/Events/Blood_Testament",
+        "status": "tentative"
+      },
+      {
+        "event_id": "hunt-update-2-10-server-downtime-2026-12-08",
+        "title": "Update 2.10 서버 점검 시작",
+        "summary": "Update 2.10 배포 점검입니다. 예상 4시간은 확정 종료로 저장하지 않았습니다.",
+        "start_date": "2026-12-08",
+        "end_date": "2026-12-08",
+        "source_url": "https://steamcommunity.com/app/594650/announcements/",
+        "status": "confirmed",
+        "start_at": "2026-12-08T17:00:00+09:00"
+      }
+    ],
+    "sections": [
+      {
+        "id": "official-carrion-first-week",
+        "category": "official",
+        "title": "Carrion's Call 첫 주말",
+        "source_urls": [
+          "https://www.huntshowdown.com/news/answer-the-carrion-s-call"
+        ]
+      },
+      {
+        "id": "official-update-2-10",
+        "category": "official",
+        "title": "Update 2.10 live 기준",
+        "source_urls": [
+          "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes"
+        ]
+      },
+      {
+        "id": "official-pearl-live",
+        "category": "official",
+        "title": "Pearl of the Bayou 출시 완료",
+        "source_urls": [
+          "https://store.steampowered.com/app/5308200"
+        ]
+      },
+      {
+        "id": "official-dll-fix",
+        "category": "official",
+        "title": "PC DLL 수정 빌드",
+        "source_urls": [
+          "https://steamcommunity.com/app/594650/announcements/"
+        ]
+      },
+      {
+        "id": "official-winters-gift",
+        "category": "official",
+        "title": "Winter's Gift 12월 15일",
+        "source_urls": [
+          "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes"
+        ]
+      },
+      {
+        "id": "community-first-week-reaction",
+        "category": "community",
+        "title": "2.10 첫 주말 반응",
+        "source_urls": [
+          "https://www.reddit.com/r/HuntShowdown/comments/1yftymc/210_carrions_call_patch_notes/"
+        ]
+      },
+      {
+        "id": "community-korea-bot-lobby",
+        "category": "community",
+        "title": "한국 커뮤니티 혼합 로비 질문",
+        "source_urls": [
+          "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58401&page=1"
+        ]
+      },
+      {
+        "id": "community-steamdb-build-27282982",
+        "category": "community",
+        "title": "SteamDB Build 27282982 추적",
+        "source_urls": [
+          "https://steamdb.info/patchnotes/27282982/"
+        ]
+      },
+      {
+        "id": "community-youtube-rachtaz",
+        "category": "community",
+        "title": "RachtaZ 2.10 개요",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=JQpPJIrw6jI"
+        ]
+      },
+      {
+        "id": "community-youtube-toxic",
+        "category": "community",
+        "title": "Toxic Pancake Pearl DLC",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=dJ6vh0vH8FA"
+        ]
+      },
+      {
+        "id": "community-youtube-psychoghost",
+        "category": "community",
+        "title": "Psychoghost Fort Carmick",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=PAcPYEmOeiw"
+        ]
+      },
+      {
+        "id": "community-youtube-rexnor",
+        "category": "community",
+        "title": "REXNOR 로비 와이프 경제",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=na67cXkn1uc"
+        ]
+      },
+      {
+        "id": "rumor-hotfix-version",
+        "category": "rumor",
+        "title": "2.10.0.2 버전명·수정 범위",
+        "source_urls": [
+          "https://steamdb.info/patchnotes/27282982/"
+        ]
+      },
+      {
+        "id": "rumor-chapter-dates",
+        "category": "rumor",
+        "title": "Carrion Chapter 2·3 날짜",
+        "source_urls": [
+          "https://www.huntshowdown.com/news/answer-the-carrion-s-call"
+        ]
+      }
+    ],
+    "source_urls": [
+      "https://www.huntshowdown.com/news/answer-the-carrion-s-call",
+      "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "https://store.steampowered.com/app/5308200",
+      "https://steamcommunity.com/app/594650/announcements/",
+      "https://www.reddit.com/r/HuntShowdown/comments/1yftymc/210_carrions_call_patch_notes/",
+      "https://gall.dcinside.com/mgallery/board/view/?id=huntshowdown&no=58401&page=1",
+      "https://steamdb.info/patchnotes/27282982/",
+      "https://www.youtube.com/watch?v=JQpPJIrw6jI",
+      "https://www.youtube.com/watch?v=dJ6vh0vH8FA",
+      "https://www.youtube.com/watch?v=PAcPYEmOeiw",
+      "https://www.youtube.com/watch?v=na67cXkn1uc"
+    ]
+  }
+}
