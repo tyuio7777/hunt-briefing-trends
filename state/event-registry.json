@@ -422,34 +422,6 @@
       "date_basis": "announced_date"
     },
     {
-      "event_id": "hunt-written-in-blood-story-challenge-release",
-      "title": "Written in Blood 무료 스토리 챌린지 공개",
-      "summary": "Bloodskin 전투와 Blood Testament 서사를 잇는 무료 Story Challenge가 공개된 날입니다.",
-      "start_date": "2026-09-15",
-      "end_date": "2026-09-15",
-      "source_url": "https://steamcommunity.com/app/594650/announcements/",
-      "status": "confirmed",
-      "start_at": null,
-      "end_at": null,
-      "briefings": [
-        {
-          "id": "2026-09-19",
-          "title": "공식 3건 · 커뮤니티 4건 · 루머 2건",
-          "subtitle": "Hotfix 2.9.0.3 · Written in Blood · Bloodskin 공략·서버 이슈",
-          "published_at": "2026-09-19T09:03:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-19.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-19.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/a2d4b282dd0c69c259b69514e75bffe727ccba6f.png"
-        }
-      ],
-      "checked_at": "2026-09-19T09:03:00+09:00",
-      "supplemental": false,
-      "kind": "other",
-      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
-      "platforms": "플랫폼별 조건 확인 필요",
-      "date_basis": "announced_date"
-    },
-    {
       "event_id": "hunt-hotfix-2-9-0-3",
       "title": "Hotfix 2.9.0.3 적용",
       "summary": "Blood Moon 음향, 조준 감도, Burgess·Saddle Bags 및 크래시 문제를 수정한 핫픽스 적용일입니다.",
