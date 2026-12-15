@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T11:43:39Z",
-  "source_checked_at": "2026-12-15T11:43:39Z",
+  "generated_at": "2026-12-15T12:13:39Z",
+  "source_checked_at": "2026-12-15T12:13:39Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1851729137133194",
+      "title": "2.10.1 Patch Notes",
+      "published_at": "2026-12-15T11:43:45Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133194"
+    },
     {
       "id": "1851729137110891",
       "title": "DLC Pearl of the Bayou is out now",
@@ -119,12 +125,6 @@
       "title": "Among Crimson Shadows | Starter Pack",
       "published_at": "2026-10-09T16:42:16Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067933995"
-    },
-    {
-      "id": "1846018067926924",
-      "title": "🩸Bound by Blood ❤️| Out Now!",
-      "published_at": "2026-10-07T17:28:58Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067926924"
     }
   ]
 }
