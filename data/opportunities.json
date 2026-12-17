@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T14:43:36Z",
+  "generated_at": "2026-12-17T15:13:37Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -247,34 +247,6 @@
       "kind": "play",
       "participation": "게임 내 이벤트 참여. 개별 보상·진행 조건은 공식 안내 확인.",
       "platforms": "플랫폼별 상세 조건은 공식 안내 확인",
-      "date_basis": "announced_date"
-    },
-    {
-      "event_id": "hunt-hotfix-2-9-0-3",
-      "title": "Hotfix 2.9.0.3 적용",
-      "summary": "Blood Moon 음향, 조준 감도, Burgess·Saddle Bags 및 크래시 문제를 수정한 핫픽스 적용일입니다.",
-      "start_date": "2026-09-19",
-      "end_date": "2026-09-19",
-      "source_url": "https://store.steampowered.com/news/app/594650/view/687517158280790457",
-      "status": "confirmed",
-      "start_at": null,
-      "end_at": null,
-      "briefings": [
-        {
-          "id": "2026-09-19",
-          "title": "공식 3건 · 커뮤니티 4건 · 루머 2건",
-          "subtitle": "Hotfix 2.9.0.3 · Written in Blood · Bloodskin 공략·서버 이슈",
-          "published_at": "2026-09-19T09:03:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-19.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-19.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/a2d4b282dd0c69c259b69514e75bffe727ccba6f.png"
-        }
-      ],
-      "checked_at": "2026-09-19T09:03:00+09:00",
-      "supplemental": false,
-      "kind": "other",
-      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
-      "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
     },
     {
@@ -1789,5 +1761,5 @@
     }
   ],
   "source_sha": "3e1efd939ad6403ee06601d81a465a27a45381bf",
-  "source_checked_at": "2026-12-17T14:43:36Z"
+  "source_checked_at": "2026-12-17T15:13:37Z"
 }
