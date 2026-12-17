@@ -1,11 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T12:13:39Z",
-  "source_checked_at": "2026-12-17T12:13:39Z",
+  "generated_at": "2026-12-17T12:43:44Z",
+  "source_checked_at": "2026-12-17T12:43:44Z",
   "status": "ok",
   "appid": 594650,
   "feed_name": "steam_community_announcements",
   "items": [
+    {
+      "id": "1852363463729127",
+      "title": "2.10.1.1 hotfix",
+      "published_at": "2026-12-17T12:15:12Z",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729127"
+    },
     {
       "id": "1851729137133194",
       "title": "2.10.1 Patch Notes",
@@ -119,12 +125,6 @@
       "title": "Cursed Kin | Premium Story Challenge",
       "published_at": "2026-10-14T16:58:38Z",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706674991"
-    },
-    {
-      "id": "1846018067933995",
-      "title": "Among Crimson Shadows | Starter Pack",
-      "published_at": "2026-10-09T16:42:16Z",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067933995"
     }
   ]
 }
