@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T14:43:41Z",
+  "generated_at": "2026-12-18T15:13:40Z",
   "status": "ok",
   "scope": "briefing_sources",
-  "from_date": "2026-12-12",
-  "through_date": "2026-12-18",
-  "previous_from_date": "2026-12-05",
+  "from_date": "2026-12-13",
+  "through_date": "2026-12-19",
+  "previous_from_date": "2026-12-06",
   "total": 0,
-  "previous_total": 14,
+  "previous_total": 9,
   "small_sample": true,
   "excluded_total": 61,
   "registry_total": 155,
@@ -16,9 +16,9 @@
       "id": "events",
       "name": "이벤트·신규 콘텐츠",
       "count": 0,
-      "previous_count": 6,
+      "previous_count": 3,
       "share": null,
-      "previous_share": 0.42857142857142855,
+      "previous_share": 0.3333333333333333,
       "articles": []
     },
     {
@@ -61,13 +61,13 @@
       "id": "unclassified",
       "name": "미분류",
       "count": 0,
-      "previous_count": 8,
+      "previous_count": 6,
       "share": null,
-      "previous_share": 0.5714285714285714,
+      "previous_share": 0.6666666666666666,
       "articles": []
     }
   ],
   "latest_briefing_at": "2026-12-12T09:00:00+09:00",
   "source_sha": "5b98b5c9f121c935dc2afd41dae66902c31a5c95",
-  "source_checked_at": "2026-12-18T14:43:41Z"
+  "source_checked_at": "2026-12-18T15:13:40Z"
 }
