@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T15:13:41Z",
+  "generated_at": "2026-12-19T15:43:40Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -231,15 +231,6 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        },
-        {
-          "id": "2026-09-21",
-          "title": "공식 2건 · 커뮤니티 3건 · 루머 1건",
-          "subtitle": "2.9.0.3 이후 안정화 · Blood Testament 장기 일정 · Bloodskin 메타",
-          "published_at": "2026-09-21T12:20:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-21.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-21.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/71ff8ae6879ab37eb0c3505d571285bc3ebe028a.png"
         }
       ],
       "checked_at": "2026-12-12T09:00:00+09:00",
@@ -1760,6 +1751,6 @@
       "date_basis": "announced_date"
     }
   ],
-  "source_sha": "9ca9cbd44a81911bab17e75547aaa63efab2bfd0",
-  "source_checked_at": "2026-12-19T15:13:41Z"
+  "source_sha": "55eb7e7124e0f755cd23c12fa1851033b3cf2401",
+  "source_checked_at": "2026-12-19T15:43:40Z"
 }
