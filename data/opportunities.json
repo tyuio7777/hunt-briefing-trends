@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T23:13:49Z",
+  "generated_at": "2026-12-21T23:43:40Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -1751,6 +1751,6 @@
       "date_basis": "announced_date"
     }
   ],
-  "source_sha": "72cd67c4e0f7f56f3de63d442624771d09567542",
-  "source_checked_at": "2026-12-21T23:13:49Z"
+  "source_sha": "adf2aafaf4181194a28a17d2538aedd18c3c2f06",
+  "source_checked_at": "2026-12-21T23:43:40Z"
 }
