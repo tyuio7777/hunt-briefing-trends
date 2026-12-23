@@ -4539,6 +4539,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [],
@@ -4864,6 +4873,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
@@ -4916,6 +4934,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
@@ -4938,6 +4965,14 @@
         {
           "topic": "events",
           "briefing_id": "2026-12-12",
+          "title": "Carrion Chapter 2·3 날짜",
+          "terms": [
+            "chapter"
+          ]
+        },
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-23",
           "title": "Carrion Chapter 2·3 날짜",
           "terms": [
             "chapter"
@@ -5076,12 +5111,29 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
         {
           "topic": "events",
           "briefing_id": "2026-12-12",
+          "title": "Toxic Pancake Pearl DLC",
+          "terms": [
+            "dlc"
+          ]
+        },
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-23",
           "title": "Toxic Pancake Pearl DLC",
           "terms": [
             "dlc"
@@ -5148,6 +5200,224 @@
           "published_at": "2026-12-12T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "fad1f7e2623821f947f0ce1d",
+      "url": "https://huntshowdown.com/releasenotes/en_US/2101-patch-notes",
+      "title": "Update 2.10.1 적용",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "official"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "0e1b4ae585d90722c70c1f6f",
+      "url": "https://reddit.com/comments/1yhgf9k",
+      "title": "Hotfix 2.10.0.2 적용",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "official"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "1af80f9ae5b81b96a274776e",
+      "url": "https://reddit.com/comments/1ylc2xm",
+      "title": "Winter's Gift 보상 사례",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [
+        "events"
+      ],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-23",
+          "title": "Winter's Gift 보상 사례",
+          "terms": [
+            "보상"
+          ]
+        }
+      ],
+      "rule_version": "1"
+    },
+    {
+      "id": "0365d04a1b3dcd7110c60146",
+      "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58633&page=1",
+      "title": "한국 커뮤니티 이벤트 설계 반응",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [
+        "events"
+      ],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-23",
+          "title": "한국 커뮤니티 이벤트 설계 반응",
+          "terms": [
+            "이벤트"
+          ]
+        }
+      ],
+      "rule_version": "1"
+    },
+    {
+      "id": "e8c720f3455012571c85f2ab",
+      "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58652&page=1",
+      "title": "한국 커뮤니티 상자 경제 체감",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "ead416995b7e69939ca9b4ab",
+      "url": "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58662&page=1",
+      "title": "한국 커뮤니티 상자 경제 체감",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [
+        "events"
+      ],
+      "origins": [
+        "community",
+        "unconfirmed"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-23",
+          "title": "Winter's Gift 상자 보상 조정설",
+          "terms": [
+            "보상"
+          ]
+        }
+      ],
+      "rule_version": "1"
+    },
+    {
+      "id": "05b61bb63cbd58551cf98ac0",
+      "url": "https://youtube.com/watch?v=JkCsr6yS_ks",
+      "title": "REXNOR Hunting Bow",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "e44ceea6d2f08b4437902b02",
+      "url": "https://youtube.com/watch?v=3ZWsooKxcxg",
+      "title": "RachtaZ Nitro 조정",
+      "first_included_at": "2026-12-23T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
@@ -5506,6 +5776,12 @@
       "briefing_id": "2026-12-12",
       "title": "2.10.0.2 버전명·수정 범위",
       "url": "https://steamdb.info/patchnotes/27282982/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-23",
+      "title": "Hotfix 2.10.1.1 적용",
+      "url": "https://steamdb.info/patchnotes/27467840/",
       "reason": "unidentified_article"
     }
   ]
