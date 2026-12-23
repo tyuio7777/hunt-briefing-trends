@@ -49,6 +49,12 @@
       "end_date": "2027-03-22",
       "supplemental": false
     },
+    "hunt-carrions-call-winters-gift": {
+      "checked_at": "2026-12-23T09:00:00+09:00",
+      "status": "confirmed",
+      "end_date": "2027-01-04",
+      "supplemental": false
+    },
     "hunt-carrions-call-winters-gift-start": {
       "checked_at": "2026-12-23T09:00:00+09:00",
       "status": "confirmed",
@@ -71,6 +77,12 @@
       "checked_at": "2026-09-28T09:05:00+09:00",
       "status": "confirmed",
       "end_date": "2026-09-28",
+      "supplemental": false
+    },
+    "hunt-double-xp-weekend-2026-12-18": {
+      "checked_at": "2026-12-23T09:00:00+09:00",
+      "status": "confirmed",
+      "end_date": "2026-12-21",
       "supplemental": false
     },
     "hunt-emergency-backend-maintenance-2026-11-20": {
@@ -2058,6 +2070,37 @@
       "date_basis": "timestamp_kst"
     },
     {
+      "event_id": "hunt-carrions-call-winters-gift",
+      "title": "Winter's Gift",
+      "summary": "공식 개시일은 2026-12-15. 커뮤니티 위키의 20일간 진행 기록을 바탕으로 Hypernatrema가 2027-01-04를 종료 예상일로 제시합니다. 공식 종료일·시간 및 일수 계산 기준은 미확인으로, 종료일은 잠정이며 시작 마일스톤과 별도 관리합니다.",
+      "start_date": "2026-12-15",
+      "end_date": "2027-01-04",
+      "source_url": "https://hypernatrema.com/hunt/guide/whats-new",
+      "status": "confirmed",
+      "kind": "play",
+      "event_type": "period",
+      "start_date_status": "confirmed",
+      "end_date_status": "tentative",
+      "participation": "공동 단계 달성 보상은 이벤트 종료 전 게임 로그인 필요. 실제 종료일과 시각은 공식 안내 또는 인게임 확인.",
+      "start_at": null,
+      "end_at": null,
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "checked_at": "2026-12-23T09:00:00+09:00",
+      "supplemental": false,
+      "platforms": "플랫폼별 조건 확인 필요",
+      "date_basis": "announced_date"
+    },
+    {
       "event_id": "hunt-carrions-call-winters-gift-start",
       "title": "Winter's Gift 시작",
       "summary": "Carrion's Call Chapter 1의 공동 이벤트 Winter's Gift가 시작되는 공식 일정입니다.",
@@ -2165,6 +2208,35 @@
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
+      "platforms": "플랫폼별 조건 확인 필요",
+      "date_basis": "announced_date"
+    },
+    {
+      "event_id": "hunt-double-xp-weekend-2026-12-18",
+      "title": "Double XP Weekend Contract",
+      "summary": "12월 18~21일 진행된 Hunter XP 2배 주말 계약입니다. 공식 X 공지를 인용한 Before The Hunt 원문 재게시 및 커뮤니티 위키·이용자 기록에서 기간을 확인했습니다. 공지에 명시된 종료 시각은 12월 21일 09:00 UTC(18:00 KST)이며 공식 X 원문은 직접 접근하지 못했습니다.",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-21",
+      "end_at": "2026-12-21T09:00:00Z",
+      "source_url": "https://beforethehunt.com/en/news/2133978106989789211-weekend-contract-double-hunter-xp-until-december-21",
+      "status": "confirmed",
+      "kind": "play",
+      "event_type": "period",
+      "participation": "모든 미션에서 Hunter XP 2배. 현재 종료된 기간.",
+      "start_at": null,
+      "briefings": [
+        {
+          "id": "2026-12-23",
+          "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+          "subtitle": "Winter's Gift 진행 · Update 2.10.1 · Hotfix 2.10.1.1",
+          "published_at": "2026-12-23T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "checked_at": "2026-12-23T09:00:00+09:00",
+      "supplemental": false,
       "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
     }
