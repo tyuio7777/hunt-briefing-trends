@@ -2,118 +2,6 @@
   "schema_version": "1.0",
   "articles": [
     {
-      "id": "75abd44ce35ba63e5f880454",
-      "url": "https://reddit.com/comments/1wpyxqh",
-      "title": "Double XP Weekend — 이벤트 중반 성장 가속",
-      "first_included_at": "2026-09-26T10:25:00+09:00",
-      "topics": [
-        "events"
-      ],
-      "origins": [
-        "official"
-      ],
-      "briefings": [
-        {
-          "id": "2026-09-26",
-          "title": "공식 2건 · 커뮤니티 3건 · 루머 1건",
-          "subtitle": "Double XP Weekend · 2.9.0.3 최신 유지 · Written in Blood 공략·다음 챕터 추적",
-          "published_at": "2026-09-26T10:25:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        }
-      ],
-      "evidence": [
-        {
-          "topic": "events",
-          "briefing_id": "2026-09-26",
-          "title": "Double XP Weekend — 이벤트 중반 성장 가속",
-          "terms": [
-            "이벤트"
-          ]
-        }
-      ],
-      "rule_version": "1"
-    },
-    {
-      "id": "60990640482249bb94e88d07",
-      "url": "https://reddit.com/comments/1wmhcmc",
-      "title": "Blood Testament 2주차 평가",
-      "first_included_at": "2026-09-26T10:25:00+09:00",
-      "topics": [
-        "events"
-      ],
-      "origins": [
-        "community",
-        "unconfirmed"
-      ],
-      "briefings": [
-        {
-          "id": "2026-09-26",
-          "title": "공식 2건 · 커뮤니티 3건 · 루머 1건",
-          "subtitle": "Double XP Weekend · 2.9.0.3 최신 유지 · Written in Blood 공략·다음 챕터 추적",
-          "published_at": "2026-09-26T10:25:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        }
-      ],
-      "evidence": [
-        {
-          "topic": "events",
-          "briefing_id": "2026-09-26",
-          "title": "Blood Testament 2주차 평가",
-          "terms": [
-            "blood testament"
-          ]
-        },
-        {
-          "topic": "events",
-          "briefing_id": "2026-09-26",
-          "title": "Blood Testament 후속 챕터 날짜 추적",
-          "terms": [
-            "챕터",
-            "blood testament"
-          ]
-        }
-      ],
-      "rule_version": "1"
-    },
-    {
-      "id": "958895ad56cef237e07f1565",
-      "url": "https://reddit.com/comments/1wok3qy",
-      "title": "Written in Blood Bloodskin 과제 공략",
-      "first_included_at": "2026-09-26T10:25:00+09:00",
-      "topics": [
-        "balance"
-      ],
-      "origins": [
-        "community"
-      ],
-      "briefings": [
-        {
-          "id": "2026-09-26",
-          "title": "공식 2건 · 커뮤니티 3건 · 루머 1건",
-          "subtitle": "Double XP Weekend · 2.9.0.3 최신 유지 · Written in Blood 공략·다음 챕터 추적",
-          "published_at": "2026-09-26T10:25:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-26.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/0be4c7f9f3bd1cdd99d27e41da281d38cc1dd6b7.jpg"
-        }
-      ],
-      "evidence": [
-        {
-          "topic": "balance",
-          "briefing_id": "2026-09-26",
-          "title": "Written in Blood Bloodskin 과제 공략",
-          "terms": [
-            "bloodskin"
-          ]
-        }
-      ],
-      "rule_version": "1"
-    },
-    {
       "id": "3dce3b3899a94e8f0cc7b7fc",
       "url": "https://store.steampowered.com/news/app/594650/view/669503396264281574",
       "title": "Double XP Weekend Contract",
@@ -5426,12 +5314,6 @@
     }
   ],
   "excluded": [
-    {
-      "briefing_id": "2026-09-26",
-      "title": "Hotfix 2.9.0.3이 여전히 최신",
-      "url": "https://steamcommunity.com/app/594650/announcements/",
-      "reason": "unidentified_article"
-    },
     {
       "briefing_id": "2026-09-28",
       "title": "후속 핫픽스 배포 시점",
