@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-18T09:43:42+00:00",
-  "size_kib": 5676,
+  "checked_at": "2026-12-25T10:13:54+00:00",
+  "size_kib": 6897,
   "warning_threshold_kib": 262144,
   "source": "github_repository_size_estimate"
 }
