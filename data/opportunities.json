@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T15:13:39Z",
+  "generated_at": "2026-12-26T15:43:41Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -231,15 +231,6 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-03.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-03.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        },
-        {
-          "id": "2026-09-28",
-          "title": "공식 3건 · 커뮤니티 5건 · 루머 2건",
-          "subtitle": "Double XP 마지막 날 · Bloodskin 점프 차단 · 무기 진행도 개선 논의",
-          "published_at": "2026-09-28T09:05:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-28.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-28.html",
-          "hero_image_url": "https://clan.fastly.steamstatic.com/images/30897473/cf8bfde7a037dad1d38cf841da98da2d30cd70d4.jpg"
         }
       ],
       "checked_at": "2026-12-26T09:00:00+09:00",
@@ -2183,5 +2174,5 @@
     }
   ],
   "source_sha": "f559b3ef9b77556c8a80bd692f7f9e47c6389276",
-  "source_checked_at": "2026-12-26T15:13:39Z"
+  "source_checked_at": "2026-12-26T15:43:41Z"
 }
