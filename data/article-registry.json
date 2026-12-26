@@ -4770,6 +4770,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
@@ -5008,6 +5017,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
@@ -5023,6 +5041,14 @@
           "topic": "events",
           "briefing_id": "2026-12-23",
           "title": "Toxic Pancake Pearl DLC",
+          "terms": [
+            "dlc"
+          ]
+        },
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-26",
+          "title": "Toxic Pancake의 Pearl DLC 외형 소개",
           "terms": [
             "dlc"
           ]
@@ -5237,7 +5263,8 @@
       "title": "한국 커뮤니티 상자 경제 체감",
       "first_included_at": "2026-12-23T09:00:00+09:00",
       "topics": [
-        "events"
+        "events",
+        "lore"
       ],
       "origins": [
         "community",
@@ -5252,6 +5279,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [
@@ -5261,6 +5297,22 @@
           "title": "Winter's Gift 상자 보상 조정설",
           "terms": [
             "보상"
+          ]
+        },
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-26",
+          "title": "한국 커뮤니티 상자 현금 보상 조정 추측",
+          "terms": [
+            "보상"
+          ]
+        },
+        {
+          "topic": "lore",
+          "briefing_id": "2026-12-26",
+          "title": "한국 커뮤니티 상자 현금 보상 조정 추측",
+          "terms": [
+            "추측"
           ]
         }
       ],
@@ -5284,6 +5336,15 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
       "evidence": [],
@@ -5306,6 +5367,167 @@
           "published_at": "2026-12-23T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-23.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "3bda5d1f1b49dfc36c55a4a5",
+      "url": "https://teapawt.net/HuntShowdown/status/2135737411090948345",
+      "title": "Holiday Cargo Crate 보상 누락 및 수정 목표",
+      "first_included_at": "2026-12-26T09:00:00+09:00",
+      "topics": [
+        "events"
+      ],
+      "origins": [
+        "official",
+        "unconfirmed"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-26",
+          "title": "Holiday Cargo Crate 보상 누락 및 수정 목표",
+          "terms": [
+            "보상"
+          ]
+        }
+      ],
+      "rule_version": "1"
+    },
+    {
+      "id": "4be0de9e38372de87b9a7061",
+      "url": "https://x.com/i/status/2135737411090948345",
+      "title": "Holiday Cargo Crate 보상 누락 및 수정 목표",
+      "first_included_at": "2026-12-26T09:00:00+09:00",
+      "topics": [
+        "events"
+      ],
+      "origins": [
+        "official"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [
+        {
+          "topic": "events",
+          "briefing_id": "2026-12-26",
+          "title": "Holiday Cargo Crate 보상 누락 및 수정 목표",
+          "terms": [
+            "보상"
+          ]
+        }
+      ],
+      "rule_version": "1"
+    },
+    {
+      "id": "48b416a367b39ef6cef245df",
+      "url": "https://teapawt.net/HuntShowdown/status/2135389926589902937",
+      "title": "개발팀 휴일 및 1월 4일 복귀 예정",
+      "first_included_at": "2026-12-26T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "official"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "9a96a87ed6095b309fa2c2fb",
+      "url": "https://hypernatrema.com/hunt/guide/whats-new",
+      "title": "Steam 커뮤니티 선물 상자 위치 지도",
+      "first_included_at": "2026-12-26T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "724d91d77bb5b657eb05e308",
+      "url": "https://youtube.com/watch?v=bko_S_E1kT0",
+      "title": "Firewitch74의 Winter’s Gift 오브젝트 안내",
+      "first_included_at": "2026-12-26T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "community"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        }
+      ],
+      "evidence": [],
+      "rule_version": "1"
+    },
+    {
+      "id": "e1340f389dc31b7c2e4da8b8",
+      "url": "https://reddit.com/comments/1yrv2wg",
+      "title": "Winter’s Gift 연장 제안과 공식 확인 여부",
+      "first_included_at": "2026-12-26T09:00:00+09:00",
+      "topics": [],
+      "origins": [
+        "unconfirmed"
+      ],
+      "briefings": [
+        {
+          "id": "2026-12-26",
+          "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
+          "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
+          "published_at": "2026-12-26T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-26.html",
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
@@ -5664,6 +5886,48 @@
       "briefing_id": "2026-12-23",
       "title": "Hotfix 2.10.1.1 적용",
       "url": "https://steamdb.info/patchnotes/27467840/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-26",
+      "title": "Steam 본편·Starter Edition 연말 할인",
+      "url": "https://store.steampowered.com/app/594650/Hunt_Showdown/?l=english",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-26",
+      "title": "Maiden’s Embrace 커뮤니티 콘테스트 외형",
+      "url": "https://press.crytek.com/for-immediate-release",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-26",
+      "title": "Maiden’s Embrace 커뮤니티 콘테스트 외형",
+      "url": "https://store.steampowered.com/app/5308200",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-26",
+      "title": "2.10.1.1 무중단 배포 기준",
+      "url": "https://steamdb.info/patchnotes/27467840/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-26",
+      "title": "Steam 커뮤니티 선물 상자 위치 지도",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857266019",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-26",
+      "title": "테스트 앱 기록과 라이브 패치 연결 여부",
+      "url": "https://steamdb.info/sub/155279/history/",
+      "reason": "unidentified_article"
+    },
+    {
+      "briefing_id": "2026-12-26",
+      "title": "테스트 앱 기록과 라이브 패치 연결 여부",
+      "url": "https://steamdb.info/app/594650/patchnotes/",
       "reason": "unidentified_article"
     }
   ]
