@@ -452,34 +452,6 @@
       "date_basis": "announced_date"
     },
     {
-      "event_id": "hunt-double-xp-weekend-2026-09-25",
-      "title": "Double XP Weekend Contract",
-      "summary": "Hunter XP를 100% 추가 획득하는 주말 계약입니다.",
-      "start_date": "2026-09-25",
-      "end_date": "2026-09-28",
-      "end_at": "2026-09-28T13:00:00Z",
-      "source_url": "https://store.steampowered.com/news/app/594650/view/669503396264281574",
-      "status": "confirmed",
-      "start_at": null,
-      "briefings": [
-        {
-          "id": "2026-09-28",
-          "title": "공식 3건 · 커뮤니티 5건 · 루머 2건",
-          "subtitle": "Double XP 마지막 날 · Bloodskin 점프 차단 · 무기 진행도 개선 논의",
-          "published_at": "2026-09-28T09:05:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-28.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/09/2026-09-28.html",
-          "hero_image_url": "https://clan.fastly.steamstatic.com/images/30897473/cf8bfde7a037dad1d38cf841da98da2d30cd70d4.jpg"
-        }
-      ],
-      "checked_at": "2026-09-28T09:05:00+09:00",
-      "supplemental": false,
-      "kind": "other",
-      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
-      "platforms": "플랫폼별 조건 확인 필요",
-      "date_basis": "announced_date"
-    },
-    {
       "event_id": "hunt-update-2-9-1",
       "title": "Update 2.9.1 적용",
       "summary": "Cursed Kin Story Challenge와 DLC Hunter 아바타, 다수의 조작·오디오·진행 수정이 적용된 업데이트입니다.",
