@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T23:43:42Z",
+  "generated_at": "2026-12-28T00:13:40Z",
   "status": "ok",
   "scope": "briefing_sources",
   "from_date": "2026-12-22",
@@ -547,5 +547,5 @@
   ],
   "latest_briefing_at": "2026-12-26T09:00:00+09:00",
   "source_sha": "79264561ddd7868e4903e6e9510b1e63f56f8374",
-  "source_checked_at": "2026-12-27T23:43:42Z"
+  "source_checked_at": "2026-12-28T00:13:40Z"
 }
