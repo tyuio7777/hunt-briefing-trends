@@ -1,6 +1,7 @@
 {
   "schema_version": "1.0",
   "articles": {
+    "https://beforethehunt.com/en/event": "2026-12-30T09:00:00+09:00",
     "https://beforethehunt.com/en/news/yt-U9kmB2ztl3w-carrion-s-call-changes-what-you-can-loot-from-a-downed-hunte": "2026-12-05T09:00:00+09:00",
     "https://bilibili.com/blackboard/era/7lAzSRx8MKsVrIib.html": "2026-10-31T09:00:00+09:00",
     "https://bilibili.com/video/BV1BEnn6VEdG": "2026-11-14T09:00:00+09:00",
@@ -16,6 +17,7 @@
     "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58111&page=1": "2026-11-28T09:00:00+09:00",
     "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58155&t=cv": "2026-11-30T09:00:00+09:00",
     "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58401&page=1": "2026-12-09T09:00:00+09:00",
+    "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58619&page=1": "2026-12-30T09:00:00+09:00",
     "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58633&page=1": "2026-12-23T09:00:00+09:00",
     "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58652&page=1": "2026-12-23T09:00:00+09:00",
     "https://gall.dcinside.com/mgallery/board/view?id=huntshowdown&no=58662&page=1": "2026-12-23T09:00:00+09:00",
@@ -119,8 +121,11 @@
     "https://store.steampowered.com/news/app/594650/view/687517158280790457": "2026-09-19T09:03:00+09:00",
     "https://surveymonkey.com/r/JTL5ZVS": "2026-10-03T09:00:00+09:00",
     "https://surveymonkey.com/r/TB3N9ZB": "2026-10-24T09:00:00+09:00",
+    "https://teapawt.net/Brucie_bonuss/status/2137565834746720640": "2026-12-30T09:00:00+09:00",
     "https://teapawt.net/HuntShowdown/status/2135389926589902937": "2026-12-26T09:00:00+09:00",
     "https://teapawt.net/HuntShowdown/status/2135737411090948345": "2026-12-26T09:00:00+09:00",
+    "https://teapawt.net/HuntShowdown/status/2137564292954145276": "2026-12-30T09:00:00+09:00",
+    "https://teapawt.net/YingxiaoluLian/status/2137849523364151485": "2026-12-30T09:00:00+09:00",
     "https://x.com/i/status/2135737411090948345": "2026-12-26T09:00:00+09:00",
     "https://youtube.com/watch?v=-Hlp0_BP4PQ": "2026-10-19T09:00:00+09:00",
     "https://youtube.com/watch?v=1_MEY4Fa9Rg": "2026-09-28T09:05:00+09:00",

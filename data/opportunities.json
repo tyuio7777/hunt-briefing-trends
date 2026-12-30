@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T23:43:42Z",
+  "generated_at": "2026-12-30T00:13:41Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -16,6 +16,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -233,7 +242,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "play",
       "participation": "게임 내 이벤트 참여. 개별 보상·진행 조건은 공식 안내 확인.",
@@ -708,6 +717,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -825,7 +843,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -843,6 +861,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -970,7 +997,7 @@
           "hero_image_url": "https://www.huntshowdown.com/files/releasenotes/Blog_1920x108070.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -988,6 +1015,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -1079,7 +1115,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1098,6 +1134,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1179,7 +1224,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1198,6 +1243,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1279,7 +1333,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1298,6 +1352,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1370,7 +1433,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1389,6 +1452,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1443,7 +1515,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1461,6 +1533,15 @@
       "end_at": "2026-11-30T18:00:00Z",
       "start_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -1534,7 +1615,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1552,6 +1633,15 @@
       "start_at": "2026-12-02T17:00:00Z",
       "end_at": "2026-12-02T20:30:00Z",
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -1598,7 +1688,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1616,6 +1706,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -1653,7 +1752,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1678,6 +1777,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1732,7 +1840,7 @@
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/ee23d0f7d8b356c0c96ad0a0be80f44ac4708000.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "date_basis": "announced_date"
     },
@@ -1747,6 +1855,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -1793,7 +1910,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1812,6 +1929,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1848,7 +1974,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1867,6 +1993,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1912,7 +2047,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1931,6 +2066,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -1949,7 +2093,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -1959,19 +2103,28 @@
     {
       "event_id": "hunt-carrions-call-winters-gift",
       "title": "Winter's Gift",
-      "summary": "공식 개시일은 2026-12-15. 커뮤니티 위키의 20일간 진행 기록을 바탕으로 Hypernatrema가 2027-01-04를 종료 예상일로 제시합니다. 공식 종료일·시간 및 일수 계산 기준은 미확인으로, 종료일은 잠정이며 시작 마일스톤과 별도 관리합니다.",
+      "summary": "공식 개시일은 2026-12-15입니다. Before The Hunt의 공동 이벤트 추적 타이머는 2027-01-05 08:00 UTC(17:00 KST) 종료를 표시합니다. 기존 2027-01-04는 위키의 20일 진행 기록을 토대로 산출한 예상일이며, Crytek의 직접 종료 확인 또는 연장 공지가 없어 새 종료일도 잠정입니다. 시작 마일스톤과 별도 관리합니다.",
       "start_date": "2026-12-15",
-      "end_date": "2027-01-04",
-      "source_url": "https://hypernatrema.com/hunt/guide/whats-new",
+      "end_date": "2027-01-05",
+      "source_url": "https://beforethehunt.com/en/event",
       "status": "confirmed",
       "kind": "play",
       "event_type": "period",
       "start_date_status": "confirmed",
       "end_date_status": "tentative",
       "participation": "공동 단계 달성 보상은 이벤트 종료 전 게임 로그인 필요. 실제 종료일과 시각은 공식 안내 또는 인게임 확인.",
+      "end_at": "2027-01-05T08:00:00Z",
       "start_at": null,
-      "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -1991,7 +2144,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
@@ -2007,6 +2160,15 @@
       "start_at": null,
       "end_at": null,
       "briefings": [
+        {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
         {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
@@ -2053,7 +2215,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -2072,6 +2234,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -2090,7 +2261,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -2109,6 +2280,15 @@
       "end_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -2127,7 +2307,7 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "kind": "other",
       "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
@@ -2149,6 +2329,15 @@
       "start_at": null,
       "briefings": [
         {
+          "id": "2026-12-30",
+          "title": "공식 5건 · 커뮤니티 6건 · 루머 2건",
+          "subtitle": "Winter’s Gift 4단계 달성 · 1월 5일 종료 잠정 · 상자 오류 후속",
+          "published_at": "2026-12-30T09:00:00+09:00",
+          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.json",
+          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-30.html",
+          "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
+        },
+        {
           "id": "2026-12-26",
           "title": "공식 6건 · 커뮤니티 4건 · 루머 3건",
           "subtitle": "선물 상자 보상 누락 · 1월 초 수정 예정 · Steam 연말 할인",
@@ -2167,12 +2356,12 @@
           "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
         }
       ],
-      "checked_at": "2026-12-26T09:00:00+09:00",
+      "checked_at": "2026-12-30T09:00:00+09:00",
       "supplemental": false,
       "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
     }
   ],
-  "source_sha": "3a5a5ff050943f4eafa4f1e4b457783e0d9f7fa3",
-  "source_checked_at": "2026-12-29T23:43:42Z"
+  "source_sha": "9adfff06b5881e464b570e472cd314346b8cd91f",
+  "source_checked_at": "2026-12-30T00:13:41Z"
 }

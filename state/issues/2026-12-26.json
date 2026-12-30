@@ -212,16 +212,17 @@
       {
         "event_id": "hunt-carrions-call-winters-gift",
         "title": "Winter's Gift",
-        "summary": "공식 개시일은 2026-12-15. 커뮤니티 위키의 20일간 진행 기록을 바탕으로 Hypernatrema가 2027-01-04를 종료 예상일로 제시합니다. 공식 종료일·시간 및 일수 계산 기준은 미확인으로, 종료일은 잠정이며 시작 마일스톤과 별도 관리합니다.",
+        "summary": "공식 개시일은 2026-12-15입니다. Before The Hunt의 공동 이벤트 추적 타이머는 2027-01-05 08:00 UTC(17:00 KST) 종료를 표시합니다. 기존 2027-01-04는 위키의 20일 진행 기록을 토대로 산출한 예상일이며, Crytek의 직접 종료 확인 또는 연장 공지가 없어 새 종료일도 잠정입니다. 시작 마일스톤과 별도 관리합니다.",
         "start_date": "2026-12-15",
-        "end_date": "2027-01-04",
-        "source_url": "https://hypernatrema.com/hunt/guide/whats-new",
+        "end_date": "2027-01-05",
+        "source_url": "https://beforethehunt.com/en/event",
         "status": "confirmed",
         "kind": "play",
         "event_type": "period",
         "start_date_status": "confirmed",
         "end_date_status": "tentative",
-        "participation": "공동 단계 달성 보상은 이벤트 종료 전 게임 로그인 필요. 실제 종료일과 시각은 공식 안내 또는 인게임 확인."
+        "participation": "공동 단계 달성 보상은 이벤트 종료 전 게임 로그인 필요. 실제 종료일과 시각은 공식 안내 또는 인게임 확인.",
+        "end_at": "2027-01-05T17:00:00+09:00"
       },
       {
         "event_id": "hunt-double-xp-weekend-2026-12-18",
