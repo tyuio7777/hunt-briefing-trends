@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-02T15:13:37Z",
+  "generated_at": "2027-01-02T15:43:39Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -222,15 +222,6 @@
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        },
-        {
-          "id": "2026-10-05",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Chapter 2 하루 전 · Long Derringer 활용 논쟁 · 콘솔 개선 과제",
-          "published_at": "2026-10-05T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
         }
       ],
       "checked_at": "2026-12-30T09:00:00+09:00",
@@ -285,15 +276,6 @@
           "published_at": "2026-10-10T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        },
-        {
-          "id": "2026-10-05",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Chapter 2 하루 전 · Long Derringer 활용 논쟁 · 콘솔 개선 과제",
-          "published_at": "2026-10-05T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
         }
       ],
@@ -440,15 +422,6 @@
           "published_at": "2026-10-10T09:00:00+09:00",
           "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.json",
           "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        },
-        {
-          "id": "2026-10-05",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Chapter 2 하루 전 · Long Derringer 활용 논쟁 · 콘솔 개선 과제",
-          "published_at": "2026-10-05T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.html",
           "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
         }
       ],
@@ -2281,5 +2254,5 @@
     }
   ],
   "source_sha": "8a52b37a4da10f8e78f5dde12e09a45b00f8601a",
-  "source_checked_at": "2027-01-02T15:13:37Z"
+  "source_checked_at": "2027-01-02T15:43:39Z"
 }
