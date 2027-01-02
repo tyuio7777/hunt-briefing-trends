@@ -2,109 +2,6 @@
   "schema_version": "1.0",
   "articles": [
     {
-      "id": "1ee27d9233c1561ca097646e",
-      "url": "https://reddit.com/comments/1wwshai",
-      "title": "Long Derringer 활용 토론",
-      "first_included_at": "2026-10-05T09:00:00+09:00",
-      "topics": [
-        "balance"
-      ],
-      "origins": [
-        "community"
-      ],
-      "briefings": [
-        {
-          "id": "2026-10-05",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Chapter 2 하루 전 · Long Derringer 활용 논쟁 · 콘솔 개선 과제",
-          "published_at": "2026-10-05T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        }
-      ],
-      "evidence": [
-        {
-          "topic": "balance",
-          "briefing_id": "2026-10-05",
-          "title": "Long Derringer 활용 토론",
-          "terms": [
-            "derringer"
-          ]
-        }
-      ],
-      "rule_version": "1"
-    },
-    {
-      "id": "0826936361340160b3c56196",
-      "url": "https://reddit.com/comments/1wu9up4",
-      "title": "Player Survey 우선순위 반응",
-      "first_included_at": "2026-10-05T09:00:00+09:00",
-      "topics": [],
-      "origins": [
-        "community"
-      ],
-      "briefings": [
-        {
-          "id": "2026-10-05",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Chapter 2 하루 전 · Long Derringer 활용 논쟁 · 콘솔 개선 과제",
-          "published_at": "2026-10-05T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        }
-      ],
-      "evidence": [],
-      "rule_version": "1"
-    },
-    {
-      "id": "3303f3425380236adfa55a37",
-      "url": "https://youtube.com/watch?v=8lkXlQ2QiLU",
-      "title": "REXNOR 최신 Hunt 영상",
-      "first_included_at": "2026-10-05T09:00:00+09:00",
-      "topics": [],
-      "origins": [
-        "community"
-      ],
-      "briefings": [
-        {
-          "id": "2026-10-05",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Chapter 2 하루 전 · Long Derringer 활용 논쟁 · 콘솔 개선 과제",
-          "published_at": "2026-10-05T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        }
-      ],
-      "evidence": [],
-      "rule_version": "1"
-    },
-    {
-      "id": "8fa8864aaf313cea8c7bba37",
-      "url": "https://youtube.com/watch?v=fNJChPCq-Dg",
-      "title": "Toxic Pancake 최신 Hunt 영상",
-      "first_included_at": "2026-10-05T09:00:00+09:00",
-      "topics": [],
-      "origins": [
-        "community"
-      ],
-      "briefings": [
-        {
-          "id": "2026-10-05",
-          "title": "공식 4건 · 커뮤니티 6건 · 루머 2건",
-          "subtitle": "Chapter 2 하루 전 · Long Derringer 활용 논쟁 · 콘솔 개선 과제",
-          "published_at": "2026-10-05T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-05.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        }
-      ],
-      "evidence": [],
-      "rule_version": "1"
-    },
-    {
       "id": "63bb88a71d62230c3dde3e6c",
       "url": "https://huntshowdown.com/news/the-story-of-blood-testament-continues",
       "title": "Blood Testament Chapter 2 적용",
@@ -5445,18 +5342,6 @@
     }
   ],
   "excluded": [
-    {
-      "briefing_id": "2026-10-05",
-      "title": "Bound by Blood DLC",
-      "url": "https://store.steampowered.com/app/4733620/Hunt_Showdown_1896__Bound_by_Blood/",
-      "reason": "unidentified_article"
-    },
-    {
-      "briefing_id": "2026-10-05",
-      "title": "Crytek Autumn Sale",
-      "url": "https://steamcommunity.com/app/594650/announcements/",
-      "reason": "unidentified_article"
-    },
     {
       "briefing_id": "2026-10-10",
       "title": "Bound by Blood DLC",

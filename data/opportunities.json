@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-02T14:43:42Z",
+  "generated_at": "2027-01-02T15:13:37Z",
   "status": "ok",
   "invalid_event_count": 0,
   "server_notices": [],
@@ -238,61 +238,6 @@
       "kind": "play",
       "participation": "게임 내 이벤트 참여. 개별 보상·진행 조건은 공식 안내 확인.",
       "platforms": "플랫폼별 상세 조건은 공식 안내 확인",
-      "date_basis": "announced_date"
-    },
-    {
-      "event_id": "hunt-update-2-9-1",
-      "title": "Update 2.9.1 적용",
-      "summary": "Cursed Kin Story Challenge와 DLC Hunter 아바타, 다수의 조작·오디오·진행 수정이 적용된 업데이트입니다.",
-      "start_date": "2026-10-05",
-      "end_date": "2026-10-05",
-      "source_url": "https://www.huntshowdown.com/releasenotes/en_US/update-291-patch-notes",
-      "status": "confirmed",
-      "start_at": null,
-      "end_at": null,
-      "briefings": [
-        {
-          "id": "2026-10-19",
-          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
-          "subtitle": "Cursed Kin 보상 구조 · Stage 2 페이싱 논쟁 · Test Server 메타데이터·오래된 일정 구분",
-          "published_at": "2026-10-19T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-19.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-19.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        },
-        {
-          "id": "2026-10-17",
-          "title": "공식 4건 · 커뮤니티 8건 · 루머 2건",
-          "subtitle": "All Hallows’ Cleave 첫 주말 · Stage 1 진행 보정 · 감염 컴파운드·이벤트 페이싱 논쟁",
-          "published_at": "2026-10-17T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-17.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-17.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        },
-        {
-          "id": "2026-10-12",
-          "title": "공식 4건 · 커뮤니티 7건",
-          "subtitle": "All Hallows’ Cleave D-1 · 감염 컴파운드 대비 · Inferno·이벤트 페이싱 논쟁",
-          "published_at": "2026-10-12T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-12.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-12.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        },
-        {
-          "id": "2026-10-10",
-          "title": "공식 6건 · 커뮤니티 6건",
-          "subtitle": "Chapter 2 실전 전환 · All Hallows’ Cleave 10월 13일 · Temperance·Long Derringer 확정",
-          "published_at": "2026-10-10T09:00:00+09:00",
-          "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.json",
-          "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/10/2026-10-10.html",
-          "hero_image_url": "https://clan.akamai.steamstatic.com/images/30897473/3c8d385c9ddae7ff6c2ca9b7036c9cc56b3c52ab.jpg"
-        }
-      ],
-      "checked_at": "2026-10-19T09:00:00+09:00",
-      "supplemental": false,
-      "kind": "update",
-      "participation": "참여·보상 조건은 공식 출처에서 확인해 주세요.",
-      "platforms": "플랫폼별 조건 확인 필요",
       "date_basis": "announced_date"
     },
     {
@@ -2336,5 +2281,5 @@
     }
   ],
   "source_sha": "8a52b37a4da10f8e78f5dde12e09a45b00f8601a",
-  "source_checked_at": "2027-01-02T14:43:42Z"
+  "source_checked_at": "2027-01-02T15:13:37Z"
 }
